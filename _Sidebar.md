@@ -1,5 +1,4 @@
 #### Incepción
-* [Incepción](Incepción)
 * [Historias de Usuario](Historias-de-Usuario)
 -------------
 #### Sprint 1
