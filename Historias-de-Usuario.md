@@ -1,4 +1,4 @@
-| Id | Nombre | Resumen | Responsable | Revisor | Puntos de Historia | Sprint |
+| Id | Nombre | Resumen | Responsable | Revisor | Puntos Historia | Sprint |
 |----|--------|---------|-------------|---------|---------------------|--------|
 | [**HU001**](HU001) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Juan Manuel Bermúdez | Gerardo Orozco | 3 | 1 |
 | [**HU002**](HU002) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Juan Manuel Bermúdez | Gerardo Orozco | 2 | 2 |
