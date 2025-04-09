@@ -1,7 +1,6 @@
 #### Incepción
 * [Incepción](Incepción)
 * [Historias de Usuario](Historias-de-Usuario)
-* [Evidencia reuniones](Evidencia-reuniones)
 -------------
 #### Sprint 1
 * [Sprint 1](Sprint-1)
