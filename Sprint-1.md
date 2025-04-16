@@ -1,7 +1,7 @@
 ## RETROSPECTIVA DAKI
 | Integrante                                   | ¿Qué debo dejar de hacer? (DROP)| 
 |----------------------------------------------|-------------|
-| Gerardo Orozco                               | No planear los tiempos            | 
+| Gerardo Orozco                               | Seguir los tutoriales en las noches            | 
 
 | Integrante                                   |  ¿Qué debo empezar hacer? (ADD)| 
 |----------------------------------------------|-------------|
