@@ -1,11 +1,11 @@
-## RETROSPECTIVA 
+## RETROSPECTIVA DAKI
 | Integrante                                   | ¿Qué debo dejar de hacer? (DROP)| 
 |----------------------------------------------|-------------|
-| Gerardo Orozco                               | No preguntar cuando tengo dificultades técnicas            | 
+| Gerardo Orozco                               | No planear los tiempos            | 
 
 | Integrante                                   |  ¿Qué debo empezar hacer? (ADD)| 
 |----------------------------------------------|-------------|
-| Gerardo Orozco                               |      Reducir la fase de preparación de las labores de ejecución de las pruebas       | 
+| Gerardo Orozco                               |      Iniciar las tareas en la mañana       | 
 
 
 | Integrante                                   | ¿Qué debo seguir haciendo? (KEEP)| 
