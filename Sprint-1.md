@@ -5,19 +5,23 @@
 | Integrante                                   | ¿Qué debo dejar de hacer? (DROP)| 
 |----------------------------------------------|-------------|
 | Gerardo Orozco                               | Seguir los tutoriales en las noches            | 
+| Juan Bermudez                               |            | 
 
 | Integrante                                   |  ¿Qué debo empezar hacer? (ADD)| 
 |----------------------------------------------|-------------|
 | Gerardo Orozco                               |      Iniciar las tareas en la mañana       | 
+| Juan Bermudez                               |            |  
 
 
 | Integrante                                   | ¿Qué debo seguir haciendo? (KEEP)| 
 |----------------------------------------------|-------------|
 | Gerardo Orozco                               |       Apartar horas para entendimiento del problema a resolver      | 
+| Juan Bermudez                               |            | 
 
 | Integrante                                   |  ¿Qué debo hacer mejor? (IMPROVE)|
 |----------------------------------------------|-------------|
 | Gerardo Orozco                               |      Reducir las horas de entendimiento del problema a resolver       | 
+| Juan Bermudez                               |            | 
 
 
 
