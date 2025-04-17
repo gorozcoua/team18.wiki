@@ -1,3 +1,6 @@
+##  DISEÑO ARQUITECTÓNICO
+![image](https://github.com/user-attachments/assets/edc58633-6479-4ee0-8bcc-a47cf5b1e0cd)
+
 ## RETROSPECTIVA DAKI
 | Integrante                                   | ¿Qué debo dejar de hacer? (DROP)| 
 |----------------------------------------------|-------------|
@@ -15,4 +18,6 @@
 | Integrante                                   |  ¿Qué debo hacer mejor? (IMPROVE)|
 |----------------------------------------------|-------------|
 | Gerardo Orozco                               |      Reducir las horas de entendimiento del problema a resolver       | 
+
+
 
