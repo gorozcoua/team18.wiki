@@ -1,6 +1,6 @@
 #### Incepción
 * [Backlog](Historias-de-Usuario)
-* [Backlog](Retrospectiva)
+* [Retrospectiva](Retrospectiva)
 -------------
 #### Sprint 1
 * [Sprint 1](Sprint-1)
