@@ -1,6 +1,6 @@
 ![Texto (Miniatura de YouTube)](https://github.com/user-attachments/assets/1aa34ebf-51a6-4f7e-b9b9-124cd15fb509)
 
-## 🧩 Plan de Mejora – Iteración 1
+## 🧩 Plan de Mejora para la Iteración 1
 
 | Área de Mejora | Acciones Específicas | Responsables | Frecuencia |
 |----------------|----------------------|--------------|------------|
