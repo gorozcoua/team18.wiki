@@ -2,7 +2,7 @@
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/3c255a75-7c01-4a0f-8a4e-f46b9958c7eb)
 ### Diagrama de clases
-![image](https://github.com/user-attachments/assets/a2f04c3f-5181-4694-b768-b391d263a171)
+![image](https://github.com/user-attachments/assets/098d3191-fd40-4b55-9817-80514a0d64f4)
 
 
 
