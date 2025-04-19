@@ -1,5 +1,9 @@
 ##  DISEÑO ARQUITECTÓNICO
+### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/3c255a75-7c01-4a0f-8a4e-f46b9958c7eb)
+### Diagrama de clases
+![image](https://github.com/user-attachments/assets/a2f04c3f-5181-4694-b768-b391d263a171)
+
 
 
 [APK V 1.0](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
