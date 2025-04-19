@@ -1,5 +1,5 @@
 ##  DISEÑO ARQUITECTÓNICO
-![image](https://github.com/user-attachments/assets/edc58633-6479-4ee0-8bcc-a47cf5b1e0cd)
+![image](https://github.com/user-attachments/assets/3c255a75-7c01-4a0f-8a4e-f46b9958c7eb)
 
 
 [APK V 1.0](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
