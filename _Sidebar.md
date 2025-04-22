@@ -4,7 +4,7 @@
 -------------
 #### Sprint 1
 * [Retrospectiva](Sprint-1)
-* [Diseño Arquitectónico](Sprint-1)
+* [Diseño Arquitectónico]([Diseño Arquitectónico sprint 1](https://github.com/gorozcoua/team18/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-sprint-1))
 * [APK V 1.0.0](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EYbwK_knzGlAlbPJLIeaD4EBI3n0FY2tjpMVGGqdVrQ_8w?e=mRq7qa)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/Efvkb7LkPIFBmTPSOpxnDosB-cmq8t5Q7hPjQbuPbgBhDw?e=0EOunC)
