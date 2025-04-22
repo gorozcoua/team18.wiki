@@ -11,8 +11,6 @@
 
 [APK V 1.0](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
 
-[Inventario de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/g_orozcos_uniandes_edu_co/Documents/SEGUNDO%20SEMESTRE/MOVILES/SEMANA%203%20-%204/SPRINT%201/[estrategia-pruebas.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/g_orozcos_uniandes_edu_co/Documents/SEGUNDO%20SEMESTRE/MOVILES/SEMANA%203%20-%204/SPRINT%201/estrategia-pruebas.docx?d=wb26fe4fb3ce441819933d23a9c670e8b&csf=1&web=1&e=Yn9d9f)?d=wb26fe4fb3ce441819933d23a9c670e8b&csf=1&web=1&e=Yn9d9f)
-
 ![Texto (Miniatura de YouTube)](https://github.com/user-attachments/assets/1aa34ebf-51a6-4f7e-b9b9-124cd15fb509)
 
 ## 🧩 Plan de Mejora para la Iteración 1
