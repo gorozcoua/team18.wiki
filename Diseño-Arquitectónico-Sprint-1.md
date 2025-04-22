@@ -1,4 +1,3 @@
-##  DISEÑO ARQUITECTÓNICO
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/3c255a75-7c01-4a0f-8a4e-f46b9958c7eb)
 ### Diagrama de clases
