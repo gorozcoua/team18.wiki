@@ -11,6 +11,7 @@ Se diseñaron y ejecutaron varios casos de prueba enfocados en la consulta de ca
 | P00102 | 22/04/2025 | Gerardo Orozco | Consultar catálogo de álbumes | Funcional | Negativo | E00102 | Consultar catálogo de álbumes en ausencia de red o falla del API | Sin incidencias |
 | P00301 | 22/04/2025 | Gerardo Orozco | Consultar listado de artistas | Funcional | Positivo | E00301 | Consultar el listado de artistas en condiciones normales | Sin incidencias |
 | P00302 | 22/04/2025 | Gerardo Orozco | Consultar listado de artistas | Funcional | Negativo | E00302 | Consultar el listado de artistas en ausencia de red o falla del API| Sin incidencias |
+
 Conclusiones
 Cobertura: Las pruebas cubrieron tanto escenarios funcionales como de error, asegurando que la aplicación responde adecuadamente ante la ausencia de red o fallos del API.
 Resultados: No se detectaron incidencias en ninguno de los escenarios probados, lo que indica que las funcionalidades principales de consulta de álbumes y artistas funcionan correctamente bajo las condiciones evaluadas.
