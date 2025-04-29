@@ -12,7 +12,7 @@
 * [Reunión semana 4](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/EbuCpnhr_hNEq_UKUuKJtLgBXTVjgmHDa71CFw2dFtq3Sg?e=gmuvn0)
 -------------
 #### Sprint 2
-* [Sprint 2](Sprint-2)
+* [Retrospectiva](Sprint-2)
 -------------
 #### Sprint 3
 * [Sprint 3](Sprint-3)
