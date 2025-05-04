@@ -3,7 +3,7 @@
 * [Retrospectiva](Retrospectiva)
 -------------
 #### Sprint 1
-* [Retrospectiva](Sprint-1)
+* [Retrospectiva Incepción](Sprint-1)
 * [Diseño Arquitectónico](Diseño-Arquitectónico)
 * [APK V1.0.2](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/Efvkb7LkPIFBmTPSOpxnDosB-cmq8t5Q7hPjQbuPbgBhDw?e=0EOunC)
@@ -12,7 +12,7 @@
 * [Reunión semana 4](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/EbuCpnhr_hNEq_UKUuKJtLgBXTVjgmHDa71CFw2dFtq3Sg?e=gmuvn0)
 -------------
 #### Sprint 2
-* [Retrospectiva](Retrospectiva-Sprint-1)
+* [Retrospectiva Iteración 1](Retrospectiva-Sprint-1)
 * [Diseño Arquitectónico](Diseño-Arquitectónico2)
 * [APK V1.0.2](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EVTWCV445PBJtXC98FeKNHcB5yU7Tel6Hj-ZZ3gS1G8UtA?e=QAJHbu)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1gu0FR7-hXAPYOTPoXzc0VRbP-PnnD4AhHkEHWnr-U_c/edit?usp=sharing)
