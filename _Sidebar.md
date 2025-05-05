@@ -10,6 +10,7 @@
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EYbwK_knzGlAlbPJLIeaD4EBI3n0FY2tjpMVGGqdVrQ_8w?e=mRq7qa)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion1)
 * [Reunión semana 4](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/EbuCpnhr_hNEq_UKUuKJtLgBXTVjgmHDa71CFw2dFtq3Sg?e=gmuvn0)
+* [Gráfica de Velocidad Iteración 1](Gráfica-de-Velocidad-Iteración-1)
 -------------
 #### Sprint 2
 * [Retrospectiva Iteración 1](Retrospectiva-Sprint-1)
