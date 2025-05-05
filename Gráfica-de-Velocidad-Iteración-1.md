@@ -1,33 +1,62 @@
 # 📈 Gráfica de Velocidad – Iteración 1
 
+## 📌 Introducción
+
+La gráfica de velocidad es una herramienta fundamental dentro del marco de trabajo ágil, ya que permite visualizar la cantidad de trabajo completado durante una iteración en comparación con el trabajo planificado. Esta métrica ayuda al equipo a entender su rendimiento, ajustar futuras estimaciones y mejorar la planificación a lo largo del proyecto.
+
+En la Iteración 1, el equipo se propuso desarrollar dos historias de usuario, las cuales fueron completadas de manera satisfactoria. A continuación, se detallan dichas historias y el análisis correspondiente de la gráfica de velocidad.
+
+---
+
 ## ✅ Historias de Usuario Desarrolladas
 
-Durante la Iteración 1 del proyecto, se planificaron y completaron exitosamente dos historias de usuario. A continuación se presentan los detalles de cada una:
-
 ### HU001 – Consultar catálogo de álbumes
-- **Descripción**: Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.
+- **Descripción**: Como usuario visitante, quiero navegar el catálogo de los álbumes para escoger los que más me interesan.
 - **Responsable**: Juan Manuel Bermúdez
-- **Puntos Historia**: 3
+- **Puntos de historia**: 3
 - **Sprint**: 1
+- **Estado**: ✅ Completada
 
 ### HU003 – Consultar el listado de artistas
-- **Descripción**: Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan.
+- **Descripción**: Como usuario visitante, quiero ver el listado de artistas para escoger los que más me interesan.
 - **Responsable**: Gerardo Orozco
-- **Puntos Historia**: 3
+- **Puntos de historia**: 3
 - **Sprint**: 1
+- **Estado**: ✅ Completada
 
-## 📊 Gráfica de Velocidad
+---
 
-La **velocidad del equipo** se representa mediante el número total de puntos de historia completados durante la iteración. Esta métrica es útil para estimar la capacidad del equipo en futuros sprints.
+## 📊 Análisis de la Gráfica de Velocidad
 
 | Iteración     | Puntos Planificados | Puntos Completados |
 |---------------|---------------------|---------------------|
 | Iteración 1   | 6                   | 6                   |
 
-![ChartGo_20250505040839](https://github.com/user-attachments/assets/7eafeb0e-8a56-4df1-8206-a3de3ebd2478)
-)
+En esta iteración se planificaron 6 puntos de historia en total, correspondientes a las dos funcionalidades mencionadas. Ambas fueron desarrolladas de forma exitosa dentro del plazo de la iteración, logrando así completar el 100% del trabajo estimado.
 
-La gráfica muestra que se planificaron 6 puntos y se completaron los 6, lo que refleja una ejecución efectiva del sprint y una estimación precisa de la capacidad del equipo.
+Este resultado refleja:
+- Una **buena planificación inicial**, en donde las estimaciones de esfuerzo fueron precisas.
+- Una **alta capacidad de ejecución del equipo**, ya que no se presentaron bloqueos técnicos ni organizativos significativos durante el desarrollo.
+- Una **buena coordinación entre los miembros responsables**, facilitando una entrega eficiente y alineada con los objetivos del sprint.
+
+---
+
+## 📷 Gráfica Visual
+
+A continuación se presenta la gráfica de velocidad correspondiente a la Iteración 1. Esta compara visualmente los puntos planificados con los puntos realmente completados:
+
+![ChartGo_20250505040839](https://github.com/user-attachments/assets/54beb819-6ff3-4b3b-8acb-af8e1cbc2c9b)
+
+
+---
+
+## 📌 Conclusiones
+
+La velocidad del equipo en la Iteración 1 fue de **6 puntos**, lo que indica una entrega total de lo planificado. Esta información servirá como punto de referencia para futuras iteraciones, tanto para ajustar el volumen de trabajo como para mejorar el proceso de estimación si se presentan desviaciones.
+
+A medida que se acumulen más iteraciones, esta métrica podrá utilizarse para construir un **historial de rendimiento** del equipo, que facilitará la toma de decisiones relacionadas con la planificación, asignación de tareas y alcance de funcionalidades por sprint.
+
+---
 
 
 
