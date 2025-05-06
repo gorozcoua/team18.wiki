@@ -10,8 +10,7 @@
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EYbwK_knzGlAlbPJLIeaD4EBI3n0FY2tjpMVGGqdVrQ_8w?e=mRq7qa)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion1)
 * [Reunión semana 4](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/EbuCpnhr_hNEq_UKUuKJtLgBXTVjgmHDa71CFw2dFtq3Sg?e=gmuvn0)
-* [Gráfica de Velocidad - Iteración 1](Gráfica-de-Velocidad-Iteración-1)
-* [Reflexión sobre la Estimación - Iteración 1](Reflexión-sobre-la-Estimación-Iteración-1)
+
 -------------
 #### Sprint 2
 * [Retrospectiva Iteración 1](Retrospectiva-Sprint-1)
@@ -21,6 +20,8 @@
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EVlUmzkdWQZEjLLTDy0Y63UB5D2rL8ynGBTnlJW1mF0zjw?e=bF0L1x)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion2)
 * [Reunión semana 5](https://docs.google.com/document/d/1YrLUOhT_qlPYiGABj-mV7eaJ0cNh0TAFdOZrRT_Ox-8/edit?usp=sharing)
+* [Gráfica de Velocidad - Iteración 1](Gráfica-de-Velocidad-Iteración-1)
+* [Reflexión sobre la Estimación - Iteración 1](Reflexión-sobre-la-Estimación-Iteración-1)
 -------------
 #### Sprint 3
 * [Sprint 3](Sprint-3)
