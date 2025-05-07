@@ -110,10 +110,34 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ---
 
-## 📘 9. Evaluación final
+## 📘 9. Conclusión de los escenarios de prueba funcional
 
 Tras ejecutar cinco escenarios de prueba funcional sobre la versión **V1.0.3** de la aplicación **Vinilos**, se concluye que el comportamiento general del sistema es estable, coherente y cumple con los requerimientos establecidos.
 
 Todas las funcionalidades probadas —catálogo de álbumes, listado de artistas y detalle de álbum— respondieron correctamente tanto a entradas válidas como a escenarios negativos, demostrando un manejo apropiado de errores y una buena experiencia en el flujo de navegación.
 
 El sistema no presentó incidencias durante la evaluación, lo que sugiere un nivel alto de madurez en esta etapa. 
+
+## 🔬 10. Resultados de Perfilamiento de la Aplicación
+
+Como complemento a la estrategia de pruebas funcionales, se realizó un perfilamiento técnico sobre la versión **V1.0.3** de la aplicación **Vinilos**, usando un dispositivo físico (**Pixel 7 con Android API 36**) y herramientas del **Android Studio Profiler** (CPU, Heap Dump y Native Memory). Este análisis permitió detectar oportunidades de mejora en aspectos clave de rendimiento.
+
+### 📈 Resumen de hallazgos
+
+#### 🔧 CPU
+- Se identificó una carga elevada en el **hilo principal**, especialmente en el método `loopOnce()` del `Looper`, con más del **50% del tiempo consumido por `dispatchMessage()`**.
+- Esto sugiere la presencia de operaciones pesadas en **callbacks de UI** que deberían externalizarse a **hilos secundarios**.
+
+#### 🧠 Memoria Nativa
+- El **hilo RenderThread** mostró un uso intensivo de recursos gráficos, con actividad frecuente en `CanvasContext::draw()` y funciones de **OpenGL**.
+- Esto evidencia **dibujado excesivo o poco optimizado**, lo que puede afectar la fluidez de la interfaz.
+
+#### 🗃️ Heap Dump
+- El análisis reveló uso significativo de memoria retenida por una sola instancia de **EmojiCompat** y múltiples vistas (como `MaterialButton`, `TextView`, `RecyclerView`, entre otros).
+- También se detectaron **layouts anidados innecesarios**, lo cual incrementa el consumo de recursos.
+
+### ✅ Recomendaciones Técnicas
+
+- Desacoplar tareas pesadas del **hilo de la UI** mediante **corutinas** o **servicios en segundo plano**.
+- Evitar **redibujos innecesarios** y optimizar la **jerarquía de vistas**.
+- Evaluar la necesidad del uso de **EmojiCompat** y simplificar el layout utilizando **ConstraintLayout** o **ViewStub**.
