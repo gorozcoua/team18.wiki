@@ -100,21 +100,21 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ## 💡 8. Recomendaciones
 
-1. **Pruebas no funcionales:**  
-   - Rendimiento con conexiones lentas  
-   - Compatibilidad con versiones recientes de Android  
-   - Accesibilidad y usabilidad
+1. **Ejecutar pruebas en dispositivos físicos:**  
+   Validar el rendimiento y la compatibilidad en dispositivos reales con distintas versiones de Android, especialmente versiones más recientes (Android 12+).
 
-2. **Ampliar cobertura:**  
-   - Funcionalidades no evaluadas (creación de álbumes, comentarios, etc.)
+2. **Cobertura de pruebas no funcionales:**  
+   Implementar pruebas de rendimiento (ejemplo, tiempo de respuesta en conexión 3G/4G), pruebas de seguridad (almacenamiento seguro de datos) y accesibilidad (tamaño de texto, navegación con lector de pantalla).
 
-3. **Automatización:**  
-   - Implementar pruebas automáticas para flujos críticos.
+3. **Preparación para pruebas de regresión:**  
+   Diseñar una suite base que pueda reutilizarse en futuras versiones, permitiendo verificar que nuevas funcionalidades no rompan las ya existentes.
 
 ---
 
-## ✅ 9. Conclusión
+## 📘 9. Evaluación final
 
-La aplicación **Vinilos V1.0.1** ha superado con éxito las pruebas funcionales realizadas. No se han identificado errores o comportamientos inesperados. Se recomienda continuar con otras etapas del aseguramiento de calidad para su futura liberación en producción.
+Tras ejecutar cinco escenarios de prueba funcional sobre la versión **V1.0.1** de la aplicación **Vinilos**, se concluye que el comportamiento general del sistema es estable, coherente y cumple con los requerimientos establecidos.
 
----
+Todas las funcionalidades probadas —catálogo de álbumes, listado de artistas y detalle de álbum— respondieron correctamente tanto a entradas válidas como a escenarios negativos, demostrando un manejo apropiado de errores y una buena experiencia en el flujo de navegación.
+
+El sistema no presentó incidencias durante la evaluación, lo que sugiere un nivel alto de madurez en esta etapa. 
