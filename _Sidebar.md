@@ -16,7 +16,7 @@
 * [Retrospectiva Iteración 1](Retrospectiva-Sprint-1)
 * [Diseño Arquitectónico](Diseño-Arquitectónico2)
 * [APK V1.0.3](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EWLFsNA64ZhCvIAkuu-H8XwBTb2J_qoBSORd7u9Nro9ePA?e=2Y5Syd)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_orozcos_uniandes_edu_co/EfcerMpmurVBjDYc2Nwd4ioB15883eJ1PNcj1WH7EpM5Zg?e=AwxnW2)
+* [Estrategia de pruebas](https://docs.google.com/document/d/1SQOc4tXHvbprap7fqz_fPPYZskUlUx9_/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EVlUmzkdWQZEjLLTDy0Y63UB5D2rL8ynGBTnlJW1mF0zjw?e=bF0L1x)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion2)
 * [Reporte del Perfilamiento de la aplicación](Reporte-Perfilamiento-App)
