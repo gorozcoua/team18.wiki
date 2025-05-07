@@ -1,4 +1,4 @@
-# 📊 Informe de Perfilamiento de Rendimiento – Aplicación Android: Vinilos
+# 📊 Informe de Perfilamiento de Aplicación – Proyecto: Vinilos
 
 **Fecha de Análisis:** 5 de mayo de 2025  
 **Dispositivo de Prueba:** Pixel 7 – Android API 36  
