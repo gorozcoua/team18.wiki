@@ -20,6 +20,7 @@
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/g_orozcos_uniandes_edu_co/EVlUmzkdWQZEjLLTDy0Y63UB5D2rL8ynGBTnlJW1mF0zjw?e=bF0L1x)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion2)
 * [Reporte del Perfilamiento de la aplicación](Reporte-Perfilamiento-App)
+* [Micro-Optimizaciones Implementadas](Micro-Optimizaciones-Implementadas)
 * [Reunión semana 5](https://docs.google.com/document/d/1YrLUOhT_qlPYiGABj-mV7eaJ0cNh0TAFdOZrRT_Ox-8/edit?usp=sharing)
 * [Gráfica de Velocidad - Iteración 1](Gráfica-de-Velocidad-Iteración-1)
 * [Reflexión sobre la Estimación - Iteración 1](Reflexión-sobre-la-Estimación-Iteración-1)
