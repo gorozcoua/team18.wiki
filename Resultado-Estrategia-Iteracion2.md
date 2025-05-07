@@ -1,8 +1,7 @@
-# 📋 Informe de Resultados de Pruebas  
+# 📋 Informe de Resultados de Estrategia de Pruebas  
 **Aplicación Bajo Pruebas (ABP): Vinilos**  
 **Versión evaluada:** Release V1.0.3  
-**Fecha del informe:** 06/06/2025  
-**Elaborado por:** Gerardo Orozco  
+**Fecha del informe:** 06/06/2025    
 **Ambiente de pruebas:**  
 - Sistema Operativo: Android Lollipop 5.0  
 - Dispositivo: Emulador Pixel 5  
