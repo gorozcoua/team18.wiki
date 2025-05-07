@@ -1,6 +1,6 @@
 # 📋 Informe de Resultados de Pruebas  
 **Aplicación Bajo Pruebas (ABP): Vinilos**  
-**Versión evaluada:** Release V1.0.1  
+**Versión evaluada:** Release V1.0.3  
 **Fecha del informe:** 06/06/2025  
 **Elaborado por:** Gerardo Orozco  
 **Ambiente de pruebas:**  
@@ -113,7 +113,7 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ## 📘 9. Evaluación final
 
-Tras ejecutar cinco escenarios de prueba funcional sobre la versión **V1.0.1** de la aplicación **Vinilos**, se concluye que el comportamiento general del sistema es estable, coherente y cumple con los requerimientos establecidos.
+Tras ejecutar cinco escenarios de prueba funcional sobre la versión **V1.0.3** de la aplicación **Vinilos**, se concluye que el comportamiento general del sistema es estable, coherente y cumple con los requerimientos establecidos.
 
 Todas las funcionalidades probadas —catálogo de álbumes, listado de artistas y detalle de álbum— respondieron correctamente tanto a entradas válidas como a escenarios negativos, demostrando un manejo apropiado de errores y una buena experiencia en el flujo de navegación.
 
