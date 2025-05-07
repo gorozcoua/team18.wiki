@@ -22,6 +22,7 @@
 * [Reporte del Perfilamiento de la aplicación](Reporte-Perfilamiento-App)
 * [Micro-Optimizaciones Implementadas](Micro-Optimizaciones-Implementadas)
 * [Reunión semana 5](https://docs.google.com/document/d/1YrLUOhT_qlPYiGABj-mV7eaJ0cNh0TAFdOZrRT_Ox-8/edit?usp=sharing)
+* [Reunión semana 6](https://docs.google.com/document/d/1YBV4PI0MDW2r9ab9g1WDQcjHLaQcrBcDWv54O9PvebU/edit?usp=sharing)
 * [Gráfica de Velocidad - Iteración 1](Gráfica-de-Velocidad-Iteración-1)
 * [Reflexión sobre la Estimación - Iteración 1](Reflexión-sobre-la-Estimación-Iteración-1)
 -------------
