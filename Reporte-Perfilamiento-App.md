@@ -1,84 +1,102 @@
-# 🧪 Informe Técnico de Perfilamiento – Aplicación Android `vinilos`
+# 📊 Informe de Perfilamiento de Rendimiento – Aplicación Android: Vinilos
 
-**Fecha de análisis:** 5 de mayo de 2025  
-**Dispositivo de prueba:** Pixel 7 (Android API 36)  
-**Entorno:** Android Studio Hedgehog | Profiler Tools  
-**Tipo de perfilamiento:** CPU (Java/Kotlin) y Memoria Nativa  
-**Objetivo:** Identificar cuellos de botella en rendimiento y uso de memoria durante la ejecución de la aplicación.
-
----
-
-## 1. 🔍 Análisis del Uso de CPU
-
-Se utilizó la herramienta **CPU Profiler** con la opción `Record Java/Kotlin Method Traces` y `Find CPU Hotspots` para identificar funciones críticas en términos de consumo de tiempo.
-
-### 🔧 Observaciones clave
-
-- El hilo principal (`main`) se encuentra altamente cargado, con una ejecución intensiva de tareas.
-- El método `loopOnce()` dentro de `Looper` es el más costoso, acumulando `58,813,747 μs` (≈ 58.8 segundos), representando un **cuello de botella severo**.
-- El método `dispatchMessage()` ocupa el **51.33% del tiempo hijo de `loopOnce()`**, indicando que los `Handler` o `callbacks` están ejecutando tareas pesadas en el hilo de UI.
-- Llamadas a métodos del tipo `nativePollOnce()` y `nextLegacy()` son recurrentes, lo cual podría estar relacionado con procesos bloqueantes o polling innecesario.
-
-### 🛠 Recomendaciones
-
-- ⚠️ **Evitar operaciones pesadas en el hilo principal.**
-  - Mover cargas intensivas (por ejemplo, procesamiento de datos, llamadas de red) a hilos secundarios utilizando `Coroutine`, `RxJava`, `ExecutorService` o `WorkManager`.
-- ✅ Utilizar `ViewModel` y `LiveData/StateFlow` para gestionar lógica fuera del hilo de UI.
-- 📌 Auditar y optimizar callbacks, listeners y `onClickListeners` para evitar cargas innecesarias en la interacción del usuario.
-- 🧪 Activar `StrictMode` para detectar operaciones de disco o red ejecutadas en el hilo principal durante el desarrollo.
+**Fecha de Análisis:** 5 de mayo de 2025  
+**Dispositivo de Prueba:** Pixel 7 – Android API 36  
+**Herramientas Utilizadas:** Android Studio Profiler (CPU, Heap Dump, Native Memory)  
+**Nombre del Proyecto:** `vinilos`
 
 ---
 
-## 2. 🧠 Análisis de Consumo de Memoria Nativa
+## 1. 🔍 Análisis de Uso de CPU
 
-Se utilizó el `Native Memory Profiler` para rastrear asignaciones y consumo de memoria en tiempo real, con especial atención en el subsistema gráfico.
+### ✔ Metodología
+Se utilizó la herramienta **"Find CPU Hotspots"** para detectar métodos de Java/Kotlin con mayor uso de CPU durante la ejecución normal de la aplicación.
 
-### 🔧 Observaciones clave
+![1](https://github.com/user-attachments/assets/98ba1799-8d08-48dd-afe7-e1fd80f8726b)
 
-- El hilo `RenderThread` de Android (`android.ui.renderthread.RenderThread`) presenta múltiples llamadas pesadas a funciones como:
-  - `CanvasContext::draw()`
-  - `GrDirectContext::flushSurfaces()`
-  - `SkCanvas`, `SkDrawable`, `SkDevice`, `GrRenderTask`
-- Se identificaron asignaciones directas de memoria con `malloc`, `operator new`, `glBufferData`, lo que indica una **carga significativa de renderizado**.
-- Llamadas constantes a `updateBufferData()` sugieren que los buffers gráficos están siendo actualizados con demasiada frecuencia.
+### 📌 Observaciones Principales
 
-### 🛠 Recomendaciones
+- Carga constante en el hilo principal (`main`), con múltiples picos de procesamiento.
+- El método `loopOnce()` del `Looper` destaca con **58,813,747 μs**, lo que indica procesamiento repetitivo o tareas pesadas en el hilo de la UI.
+- Métodos como `nextLegacy()`, `nativePollOnce()` y `dispatchMessage()` también muestran alta actividad.
+- `dispatchMessage()` consume el **51.33% del tiempo hijo** de `loopOnce()`, lo cual revela que los mensajes/callbacks en la UI son costosos.
 
-- 🖼 **Reducir el número de redibujos innecesarios.**
-  - Auditar el uso de `invalidate()` o animaciones que fuerzan el redibujado constante.
-- 🧹 Optimizar recursos gráficos:
-  - Evitar crear nuevas instancias de `Bitmap`, `Canvas`, o `Drawable` dentro de métodos que se ejecutan frecuentemente como `onDraw()` o `onBindViewHolder()`.
-- 📉 Usar bibliotecas de imágenes eficientes como **Coil** o **Glide** para gestionar la carga y caché de recursos visuales.
-- 🧪 Evaluar el uso de herramientas como `LeakCanary` para detectar y prevenir **fugas de memoria nativa**.
+### ✅ Recomendaciones
+
+- Revisar qué tareas se ejecutan en los `Handlers` o callbacks de UI.
+- Externalizar operaciones pesadas del hilo principal usando `Coroutine`, `ExecutorService`, o `WorkManager`.
+- Usar herramientas como `StrictMode` para identificar operaciones bloqueantes.
 
 ---
 
-## 3. 📊 Resumen General
+## 2. 🧠 Análisis de Memoria Nativa
 
-| Categoría | Problema Detectado | Recomendación |
-|----------|--------------------|---------------|
-| **CPU (UI Thread)** | Uso intensivo del método `loopOnce()` y callbacks pesados en `dispatchMessage()` | Migrar lógica pesada a hilos secundarios con `Coroutines` o `WorkManager` |
-| **Renderizado** | Carga gráfica alta en `RenderThread` y uso excesivo de `Skia/OpenGL` | Optimizar redibujado, uso de `Canvas`, y emplear bibliotecas como Glide |
-| **Memoria Nativa** | Asignaciones constantes por `malloc`, `operator new`, buffers gráficos | Minimizar creación de objetos gráficos durante la ejecución activa |
+### ✔ Metodología
+Se usó el perfilador de **"Native Allocations"** para rastrear el consumo de memoria en procesos gráficos y nativos.
 
----
+![2](https://github.com/user-attachments/assets/b603b563-9e56-40ab-9f39-2c6b017b0b7a)
 
-## 4. ✅ Recomendaciones Generales
+### 📌 Observaciones Principales
 
-- ⚙️ **Implementar `StrictMode`** en modo desarrollo para detectar malas prácticas (I/O o red en UI thread).
-- 🔎 **Utilizar `Systrace` o `Perfetto`** para un análisis más granular del comportamiento del sistema.
-- 💾 Habilitar `Memory Profiler` con `GC Root Analysis` para identificar fugas de memoria.
-- 🧪 Repetir pruebas en diferentes dispositivos/emuladores para comparar el comportamiento.
+- El hilo `android.ui.renderthread.RenderThread` muestra uso intensivo de memoria nativa.
+- Actividad frecuente de métodos como `CanvasContext::draw()`, `GrDirectContext::flushSurfaces()` y funciones de OpenGL (`glBufferData`).
+- Alta asignación de memoria a través de `malloc`, `operator new`, y elementos de Skia (`SkDrawable`, `SkCanvas`, `GrRenderTask`).
+- Indicios de dibujado excesivo o poco optimizado en la UI.
 
----
+### ✅ Recomendaciones
 
-## 5. 📚 Recursos Sugeridos
-
-- [Android Performance Patterns - Google](https://developer.android.com/topic/performance)
-- [Guide to Background Processing](https://developer.android.com/guide/background)
-- [Memory Profiler Overview](https://developer.android.com/studio/profile/memory-profiler)
-- [Jetpack Compose Performance Tips](https://developer.android.com/jetpack/compose/performance)
+- Evitar redibujos innecesarios, revisando llamadas a `invalidate()` o `requestLayout()`.
+- Optimizar el uso de `Canvas`, `Bitmap` y otras operaciones gráficas.
+- Utilizar bibliotecas como **Glide** o **Coil** para gestión de imágenes eficiente.
 
 ---
 
+## 3. 🗃 Análisis de Heap Dump
 
+### ✔ Metodología
+Análisis realizado mediante `Heap Dump` en tiempo de ejecución, usando agrupación por clase.
+
+![3](https://github.com/user-attachments/assets/c4097ed0-dab7-4fa6-86b4-1e0760aa5d8b)
+
+### 📌 Observaciones Principales
+
+| Clase               | Retained Size | Instancias |
+|---------------------|----------------|------------|
+| `EmojiCompat`       | 352,389 bytes  | 1          |
+| `MaterialButton`    | 12,493 bytes   | 66         |
+| `MaterialTextView`  | 11,193 bytes   | 64         |
+| `RecyclerView`      | 11,197 bytes   | 10         |
+| `LinearLayout`      | 9,639 bytes    | 96         |
+| `CardView`          | 9,505 bytes    | 9          |
+
+- `EmojiCompat` ocupa una cantidad significativa de memoria retenida, aunque solo tiene una instancia.
+- Varias vistas (`MaterialButton`, `TextView`, `RecyclerView`, `LinearLayout`) tienen un peso considerable.
+
+### ✅ Recomendaciones
+
+- Evaluar si `EmojiCompat` es necesario. Considerar desactivarlo si no se utiliza.
+- Reducir el uso de layouts anidados: optar por `ConstraintLayout`.
+- Utilizar `ViewStub` o `include` para mejorar eficiencia.
+- Optimizar adaptadores y vistas reciclables como `RecyclerView`.
+
+---
+
+## 4. 📌 Conclusiones Generales
+
+| Aspecto Analizado     | Resultado / Estado                     | Recomendaciones                          |
+|------------------------|----------------------------------------|-------------------------------------------|
+| **Hilo Principal (UI)** | Saturado con tareas repetitivas        | Mover lógica pesada a hilos secundarios   |
+| **CPU**                | Consumo elevado en `dispatchMessage()` | Revisar callbacks registrados             |
+| **Memoria Nativa**     | Carga alta en RenderThread y Skia      | Optimizar renderizado gráfico             |
+| **Heap Dump**          | Uso ineficiente de vistas y componentes| Minimizar layouts anidados y vistas innecesarias |
+
+---
+
+## 🛠 Herramientas y Buenas Prácticas Recomendadas
+
+- `StrictMode`: para detectar operaciones de I/O en el hilo principal.
+- `Memory Profiler`: para seguimiento en tiempo real del uso de memoria.
+- `Systrace` / `Perfetto`: para visualizar cuellos de botella en ejecución.
+- `LeakCanary`: para detección automática de fugas de memoria.
+
+---
