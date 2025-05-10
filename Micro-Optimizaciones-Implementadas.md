@@ -129,7 +129,7 @@ override fun onCreateView(
 ```
 ## 10. Estrategia de caché en disco para Glide
 **Explicación**: 
-Esta microoptimización se centra en la primera estrategia para manejar caché de imágenes proporcionada por Glide, la estrategia consiste tanto en la utilización en sí de la librería Glide como de la estrategia de manejar caché en disco para un pintado más óptimo de imágenes en la interfaz.  
+Esta microoptimización se centra en la primera estrategia para manejar caché de imágenes proporcionada por Glide. La estrategia consiste tanto en la utilización en sí de la librería Glide como de la estrategia de manejar caché en disco para un pintado más óptimo de imágenes en la interfaz.  
 
 ```kotlin
 // AlbumAdapter.kt
