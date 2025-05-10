@@ -10,6 +10,11 @@ Luego de la inspección ejecutada por el Lint de Android, se procede a eliminar 
 Se inspeccionan manualmente las clases para identificar imports en color gris que corresponden a los no utilizados.
 ![image](https://github.com/user-attachments/assets/c681ac73-613f-4497-ad01-7477db9a91be)
 
+## 3. Modificar el ciclo de procesamiento de la respuesta del servidor
+**Explicación**:
+Se refactoriza la clase adaptadora NetWorkServiceAdapter para evitar la creación de objetos innecesarios dentro de los ciclos for.
+![image](https://github.com/user-attachments/assets/fd0dd485-6034-4385-b2a8-5586f9424a2b)
+
 ## 1. Sistema de Caché
 **Explicación**: 
 Esta microoptimización implementa un sistema de caché local que almacena los datos de las pistas de los álbumes. Esto reduce significativamente las llamadas a la red, mejora el rendimiento de la aplicación y permite un funcionamiento básico sin conexión. El sistema verifica primero si los datos están en caché antes de realizar una llamada a la red.
