@@ -21,7 +21,7 @@ El Lint de Android sugiere eliminar el estilo de borde de los botones superiores
 
 ![image](https://github.com/user-attachments/assets/9d203a42-6b08-4c78-99ab-37ca769810a1)
 
-## 1. Sistema de Caché
+## 5. Sistema de Caché
 **Explicación**: 
 Esta microoptimización implementa un sistema de caché local que almacena los datos de las pistas de los álbumes. Esto reduce significativamente las llamadas a la red, mejora el rendimiento de la aplicación y permite un funcionamiento básico sin conexión. El sistema verifica primero si los datos están en caché antes de realizar una llamada a la red.
 
@@ -42,7 +42,7 @@ suspend fun refreshTracksData(albumId: Int): List<Track> {
 }
 ```
 
-## 2. Manejo de Estados
+## 6. Manejo de Estados
 **Explicación**: 
 Esta microoptimización implementa un sistema robusto de manejo de estados utilizando LiveData. Permite una gestión eficiente de los errores de red y las actualizaciones de la UI. El sistema mantiene un estado consistente de la aplicación y evita problemas comunes como la pérdida de estado durante cambios de configuración.
 
@@ -66,7 +66,7 @@ private fun refreshDataFromRepository() {
 }
 ```
 
-## 3. Optimización de UI
+## 7. Optimización de UI
 **Explicación**: 
 Esta microoptimización se centra en la eficiencia de la interfaz de usuario. Implementa una configuración optimizada del RecyclerView y un sistema de observación de datos que reduce las recreaciones innecesarias de vistas. Esto resulta en una UI más fluida y un mejor rendimiento general.
 
@@ -82,7 +82,7 @@ viewModel.tracks.observe(viewLifecycleOwner) { tracks ->
 }
 ```
 
-## 4. Modelo de Datos
+## 8. Modelo de Datos
 **Explicación**: 
 Esta microoptimización define una estructura de datos clara y eficiente para los álbumes. El modelo está diseñado para facilitar el almacenamiento en caché y la serialización/deserialización de datos. Incluye un identificador único para cada álbum, lo que permite una gestión eficiente de la caché.
 
@@ -99,7 +99,7 @@ data class Album (
 )
 ```
 
-## 5. Corrutinas y Asincronía
+## 9. Corrutinas y Asincronía
 **Explicación**: 
 Esta microoptimización implementa un sistema de corrutinas para manejar operaciones asíncronas. Utiliza Dispatchers específicos para diferentes tipos de operaciones, lo que resulta en un mejor manejo de hilos y un rendimiento optimizado. Las corrutinas permiten operaciones asíncronas más limpias y eficientes.
 
@@ -113,7 +113,7 @@ viewModelScope.launch(Dispatchers.Default) {
 }
 ```
 
-## 6. Gestión de Recursos
+## 10. Gestión de Recursos
 **Explicación**: 
 Esta microoptimización se centra en la gestión eficiente de recursos de la aplicación. Implementa un inflado optimizado de vistas y un mejor manejo de la memoria. Esto reduce el consumo de recursos y previene problemas comunes como fugas de memoria.
 
