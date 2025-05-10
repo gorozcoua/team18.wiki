@@ -53,17 +53,19 @@ val eventNetworkError: LiveData<Boolean>
     get() = _eventNetworkError
 
 private fun refreshDataFromRepository() {
-    try {
-        viewModelScope.launch(Dispatchers.Default) {
-            withContext(Dispatchers.IO) {
-                val data = albumDetailRepository.refreshTracksData(albumId)
-                _tracks.postValue(data)
+        try {
+            viewModelScope.launch(Dispatchers.Default) {
+                withContext(Dispatchers.IO) {
+                    val data = albumDetailRepository.refreshData(albumId)
+                    _tracks.postValue(data)
+                }
+                _eventNetworkError.postValue(false)
+                _isNetworkErrorShown.postValue(false)
             }
+        } catch (e: Exception) {
+            _eventNetworkError.value = true
         }
-    } catch (e: Exception) {
-        _eventNetworkError.value = true
     }
-}
 ```
 
 ## 7. Optimización de UI
