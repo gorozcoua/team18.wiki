@@ -1,5 +1,15 @@
 # Reporte de Microoptimizaciones - Proyecto Vinilos
 
+## 1. Eliminar los recursos no utilizados
+**Explicación**:
+Luego de la inspección ejecutada por el Lint de Android, se procede a eliminar reursos no utilizados reportados por la herramienta.
+![image](https://github.com/user-attachments/assets/818861e1-1efa-47b6-ae1b-89c33506db3d)
+
+## 2. Eliminar imports no utilizados
+**Explicación**:
+Se inspeccionan manualmente las clases para identificar imports en color gris que corresponden a los no utilizados.
+![image](https://github.com/user-attachments/assets/c681ac73-613f-4497-ad01-7477db9a91be)
+
 ## 1. Sistema de Caché
 **Explicación**: 
 Esta microoptimización implementa un sistema de caché local que almacena los datos de las pistas de los álbumes. Esto reduce significativamente las llamadas a la red, mejora el rendimiento de la aplicación y permite un funcionamiento básico sin conexión. El sistema verifica primero si los datos están en caché antes de realizar una llamada a la red.
@@ -107,13 +117,6 @@ override fun onCreateView(
 }
 ```
 
-## 7. Eliminar los recursos no utilizados
-**Explicación**:
-Luego de la inspección ejecutada por el Lint de Android, se procede a eliminar reursos no utilizados reportados por la herramienta.
-![image](https://github.com/user-attachments/assets/818861e1-1efa-47b6-ae1b-89c33506db3d)
 
-**Explicación**:
-Se inspeccionan manualmente las clases para identificar imports en color gris que corresponden a los no utilizados.
-![image](https://github.com/user-attachments/assets/c681ac73-613f-4497-ad01-7477db9a91be)
 
 
