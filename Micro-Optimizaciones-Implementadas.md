@@ -107,3 +107,9 @@ override fun onCreateView(
 }
 ```
 
+## 7. Eliminar los recursos no utilizados
+**Explicación**:
+Luego de la inspección ejecutada por el Lint de Android, se procede a eliminar reursos no utilizados reportados por la herramienta.
+![image](https://github.com/user-attachments/assets/818861e1-1efa-47b6-ae1b-89c33506db3d)
+
+
