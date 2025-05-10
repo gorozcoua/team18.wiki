@@ -15,6 +15,12 @@ Se inspeccionan manualmente las clases para identificar imports en color gris qu
 Se refactoriza la clase adaptadora NetWorkServiceAdapter para evitar la creación de objetos innecesarios dentro de los ciclos for.
 ![image](https://github.com/user-attachments/assets/fd0dd485-6034-4385-b2a8-5586f9424a2b)
 
+## 4. Estilo de botones  de navegación superiores sin borde
+**Explicación**:
+El lint de Android sugiere eliminar el estilo bordeado de los botones superiores de navegación.
+
+![image](https://github.com/user-attachments/assets/9d203a42-6b08-4c78-99ab-37ca769810a1)
+
 ## 1. Sistema de Caché
 **Explicación**: 
 Esta microoptimización implementa un sistema de caché local que almacena los datos de las pistas de los álbumes. Esto reduce significativamente las llamadas a la red, mejora el rendimiento de la aplicación y permite un funcionamiento básico sin conexión. El sistema verifica primero si los datos están en caché antes de realizar una llamada a la red.
