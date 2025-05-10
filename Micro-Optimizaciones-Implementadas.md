@@ -17,7 +17,7 @@ Se refactoriza la clase adaptadora NetWorkServiceAdapter para evitar la creació
 
 ## 4. Estilo de botones  de navegación superiores sin borde
 **Explicación**:
-El Lint de Android sugiere eliminar el estilo bordeado de los botones superiores de navegación.
+El Lint de Android sugiere eliminar el estilo de borde de los botones superiores de navegación.
 
 ![image](https://github.com/user-attachments/assets/9d203a42-6b08-4c78-99ab-37ca769810a1)
 
