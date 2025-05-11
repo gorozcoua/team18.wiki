@@ -51,9 +51,10 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ### 📊 Resumen general:
 
-| Total de pruebas ejecutadas | Pruebas con incidencias | Pruebas exitosas |
-|-----------------------------|--------------------------|------------------|
-| 5                           | 2                        | 5 (100%)         |
+| Total de pruebas ejecutadas | Pruebas con incidencias | Incidencias resueltas | Pruebas exitosas |
+|-----------------------------|--------------------------|------------------------|------------------|
+| 5                           | 2                        | 2                      | 5 (100%)         |
+
 
 ### 🗂️ Detalle por prueba:
 
