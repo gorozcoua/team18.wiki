@@ -57,13 +57,14 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ### 🗂️ Detalle por prueba:
 
-| ID Prueba | Fecha       | Tester          | Funcionalidad                | Requerimiento | Tipo Escenario | Escenario        | Resultado         |
-|-----------|-------------|------------------|-------------------------------|----------------|----------------|------------------|-------------------|
-| P00101    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Positivo       | E00101           | Sin incidencias   |
-| P00102    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Negativo       | E00102           | Sin incidencias   |
-| P00301    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Positivo       | E00301           | Sin incidencias   |
-| P00302    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Negativo       | E00302           | Sin incidencias   |
-| P00201    | 06/06/2025  | Gerardo Orozco  | Consultar detalle de álbum    | Funcional      | Positivo       | E00201           | Sin incidencias   |
+| ID Prueba | Fecha       | Tester          | Funcionalidad                | Requerimiento | Tipo Escenario | Escenario | Resultado         | Artefacto          | Observaciones       |
+|-----------|-------------|------------------|-------------------------------|----------------|----------------|-----------|--------------------|---------------------|----------------------|
+| P00101    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Positivo       | E00101    | Sin incidencias   | Evidencia_P00101.png |                      |
+| P00102    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Negativo       | E00102    | Sin incidencias   | Evidencia_P00102.png |                      |
+| P00301    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Positivo       | E00301    | Sin incidencias   | Evidencia_P00301.png |                      |
+| P00302    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Negativo       | E00302    | Sin incidencias   | Evidencia_P00302.png |                      |
+| P00201    | 06/06/2025  | Gerardo Orozco  | Consultar detalle de álbum    | Funcional      | Positivo       | E00201    | Sin incidencias   | Evidencia_P00201.png |                      |
+
 
 ---
 
