@@ -67,7 +67,6 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 | P00201    | 06/06/2025 | Gerardo Orozco | Consultar detalle de álbum    | Funcional      | Positivo       | E00201    | Sin incidencias                                               | VerDetalleAlbumTest.kt  | Ejecutar con red     |
 
 
-
 ---
 
 ## 🔎 6. Análisis por funcionalidad
