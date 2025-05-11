@@ -58,13 +58,14 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ### 🗂️ Detalle por prueba:
 
-| ID Prueba | Fecha       | Tester          | Funcionalidad                | Requerimiento | Tipo Escenario | Escenario | Resultado         | Artefacto          | Observaciones       |
-|-----------|-------------|------------------|-------------------------------|----------------|----------------|-----------|--------------------|---------------------|----------------------|
-| P00101    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Positivo       | E00101    | Sin incidencias   | VerAlbumesTest.kt |     Ejecutar con red    |
-| P00102    | 22/04/2025  | Gerardo Orozco  | Consultar catálogo de álbumes | Funcional      | Negativo       | E00102    | [27](https://github.com/gorozcoua/team18/issues/27)   | VerAlbumesSinRedTest.kt |     Ejecutar sin red    |
-| P00301    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Positivo       | E00301    | Sin incidencias   | VerMusicosTest.kt |     Ejecutar con red    |
-| P00302    | 22/04/2025  | Gerardo Orozco  | Consultar listado de artistas | Funcional      | Negativo       | E00302    | [27](https://github.com/gorozcoua/team18/issues/27)    | VerMusicosSinRedTest.kt |     Ejecutar sin red    |
-| P00201    | 06/06/2025  | Gerardo Orozco  | Consultar detalle de álbum    | Funcional      | Positivo       | E00201    | Sin incidencias   | VerDetalleAlbumTest.kt |     Ejecutar con red    |
+| ID Prueba | Fecha      | Tester         | Funcionalidad                 | Requerimiento | Tipo Escenario | Escenario | Resultado                                                      | Artefacto               | Observaciones       |
+|-----------|------------|----------------|-------------------------------|----------------|----------------|-----------|----------------------------------------------------------------|--------------------------|----------------------|
+| P00101    | 22/04/2025 | Gerardo Orozco | Consultar catálogo de álbumes | Funcional      | Positivo       | E00101    | Sin incidencias                                               | VerAlbumesTest.kt       | Ejecutar con red     |
+| P00102    | 22/04/2025 | Gerardo Orozco | Consultar catálogo de álbumes | Funcional      | Negativo       | E00102    | [27](https://github.com/gorozcoua/team18/issues/27)           | VerAlbumesSinRedTest.kt | Ejecutar sin red     |
+| P00301    | 22/04/2025 | Gerardo Orozco | Consultar listado de artistas | Funcional      | Positivo       | E00301    | Sin incidencias                                               | VerMusicosTest.kt       | Ejecutar con red     |
+| P00302    | 22/04/2025 | Gerardo Orozco | Consultar listado de artistas | Funcional      | Negativo       | E00302    | [27](https://github.com/gorozcoua/team18/issues/27)           | VerMusicosSinRedTest.kt | Ejecutar sin red     |
+| P00201    | 06/06/2025 | Gerardo Orozco | Consultar detalle de álbum    | Funcional      | Positivo       | E00201    | Sin incidencias                                               | VerDetalleAlbumTest.kt  | Ejecutar con red     |
+
 
 
 ---
