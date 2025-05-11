@@ -15,7 +15,7 @@
 #### Sprint 2
 * [Retrospectiva Iteración 1](Retrospectiva-Sprint-1)
 * [Diseño Arquitectónico](Diseño-Arquitectónico2)
-* [APK V1.0.3](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EWLFsNA64ZhCvIAkuu-H8XwBTb2J_qoBSORd7u9Nro9ePA?e=2Y5Syd)
+* [APK V1.0.4](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EWLFsNA64ZhCvIAkuu-H8XwBTb2J_qoBSORd7u9Nro9ePA?e=emH4sm)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1SQOc4tXHvbprap7fqz_fPPYZskUlUx9_/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
 * [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1ItuzRPx0NBNmNuA139vFhEZ90jykP0iY/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion2)
