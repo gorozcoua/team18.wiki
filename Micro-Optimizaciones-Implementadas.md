@@ -101,18 +101,127 @@ data class Album (
 )
 ```
 
-## 9. Corrutinas y Asincronía
-**Explicación**: 
-Esta microoptimización implementa un sistema de corrutinas para manejar operaciones asíncronas. Utiliza Dispatchers específicos para diferentes tipos de operaciones, lo que resulta en un mejor manejo de hilos y un rendimiento optimizado. Las corrutinas permiten operaciones asíncronas más limpias y eficientes.
+## 9. Optimización de Red con Corrutinas
+
+## 9.1 Implementación de Corrutinas en ViewModels
+Explicación: Esta microoptimización implementa corrutinas en los ViewModels para manejar operaciones asíncronas de manera eficiente. Utiliza el scope del ViewModel para garantizar la cancelación automática cuando el ViewModel se destruye, mejorando el manejo de recursos y la experiencia del usuario.
+
+```kotlin
+// AlbumViewModel.kt
+private fun refreshDataFromNetwork() {
+    viewModelScope.launch(Dispatchers.IO) {
+        try {
+            val data = albumRepository.refreshData()
+            _albums.postValue(data)
+            _eventNetworkError.postValue(false)
+        } catch (e: Exception) {
+            _eventNetworkError.postValue(true)
+        }
+    }
+}
+```
+
+## 9.2 Sistema de Caché en Repositories
+Explicación: Esta microoptimización implementa un sistema de caché en los repositories que reduce las llamadas a la red. Primero verifica si los datos están disponibles localmente antes de realizar una petición a la red, optimizando el consumo de datos y mejorando los tiempos de respuesta.
+
+```kotlin
+// AlbumRepository.kt
+suspend fun refreshData(): List<Album> {
+    val cache = CacheManager.getInstance(application.applicationContext)
+    val potentialResp = cache.getAlbums()
+
+    return if (potentialResp.isEmpty()) {
+        val albums = NetworkServiceAdapter.getInstance(application)
+            .getAlbums()
+        cache.addAlbums(albums)
+        albums
+    } else {
+        potentialResp
+    }
+}
+```
+
+## 9.3 Conversión de Callbacks a Corrutinas
+Explicación: Esta microoptimización convierte las llamadas asíncronas basadas en callbacks a corrutinas, permitiendo un código más limpio y fácil de mantener. Utiliza suspendCoroutine para transformar las operaciones asíncronas tradicionales en corrutinas.
+
+```kotlin
+// NetworkServiceAdapter.kt
+suspend fun getAlbums() = suspendCoroutine<List<Album>>{ cont->
+    requestQueue.add(getRequest("albums",
+        { response ->
+            val resp = JSONArray(response)
+            val list = mutableListOf<Album>()
+            for (i in 0 until resp.length()) {
+                val item = resp.getJSONObject(i)
+                list.add(Album(albumId = item.getInt("id"),
+                             name = item.getString("name"),
+                             cover = item.getString("cover"),
+                             recordLabel = item.getString("recordLabel"),
+                             releaseDate = item.getString("releaseDate"),
+                             genre = item.getString("genre"),
+                             description = item.getString("description")))
+            }
+            cont.resume(list)
+        },
+        {
+            cont.resumeWithException(it)
+        }))
+}
+```
+
+## 9.4 Implementación de Múltiples Dispatchers
+Explicación: Esta microoptimización implementa el uso de múltiples dispatchers para diferentes tipos de operaciones, permitiendo una mejor gestión de recursos y un rendimiento optimizado según el tipo de operación.
 
 ```kotlin
 // AlbumDetailViewModel.kt
-viewModelScope.launch(Dispatchers.Default) {
-    withContext(Dispatchers.IO) {
-        val data = albumDetailRepository.refreshTracksData(albumId)
-        _tracks.postValue(data)
+private fun refreshDataFromRepository() {
+    try {
+        viewModelScope.launch(Dispatchers.Default) {
+            withContext(Dispatchers.IO) {
+                val data = albumDetailRepository.refreshData(albumId)
+                _tracks.postValue(data)
+            }
+            _eventNetworkError.postValue(false)
+        }
+    } catch (e: Exception) {
+        _eventNetworkError.value = true
     }
 }
+```
+
+## 9.5 Manejo de Errores en Corrutinas
+Explicación: Esta microoptimización implementa un sistema robusto de manejo de errores en las corrutinas, permitiendo una mejor gestión de excepciones y proporcionando feedback adecuado al usuario.
+
+```kotlin
+// MusicianViewModel.kt
+private fun refreshDataFromNetwork() {
+    viewModelScope.launch(Dispatchers.IO) {
+        try {
+            val data = musicianRepository.refreshData()
+            _musicians.postValue(data)
+            _eventNetworkError.postValue(false)
+            _isNetworkErrorShown.postValue(false)
+        } catch (e: Exception) {
+            Log.e("NetworkError", "Error getting musicians", e)
+            _eventNetworkError.postValue(true)
+        }
+    }
+}
+```
+
+## 9.6 Dependencias de Corrutinas
+Explicación: Esta microoptimización define las dependencias necesarias para implementar corrutinas en Android, asegurando la compatibilidad y el rendimiento óptimo de las operaciones asíncronas.
+
+```gradle
+// build.gradle
+dependencies {
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.3.9'
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2"
+}
+```
+
+Estas microoptimizaciones trabajan en conjunto para proporcionar una base sólida para operaciones asíncronas en la aplicación, mejorando significativamente el rendimiento y la experiencia del usuario.
+
 ```
 
 ## 10. Gestión de Recursos
@@ -129,7 +238,7 @@ override fun onCreateView(
     return view
 }
 ```
-## 10. Estrategia de caché en disco para Glide
+## 11. Estrategia de caché en disco para Glide
 **Explicación**: 
 Esta microoptimización se centra en la primera estrategia para manejar caché de imágenes proporcionada por Glide. La estrategia consiste tanto en la utilización en sí de la librería Glide como de la estrategia de manejar caché en disco para un pintado más óptimo de imágenes en la interfaz.  
 
