@@ -12,6 +12,8 @@
 ### ✔ Metodología
 Se utilizó la herramienta **"Find CPU Hotspots"** para detectar métodos de Java/Kotlin con mayor uso de CPU durante la ejecución normal de la aplicación.
 
+![Screenshot 2025-05-05 005843](https://github.com/user-attachments/assets/c39e0208-c38d-43cb-83ac-28d846d8bf92)
+
 ![1](https://github.com/user-attachments/assets/98ba1799-8d08-48dd-afe7-e1fd80f8726b)
 
 ### 📌 Observaciones Principales
@@ -33,6 +35,8 @@ Se utilizó la herramienta **"Find CPU Hotspots"** para detectar métodos de Jav
 
 ### ✔ Metodología
 Se usó el perfilador de **"Native Allocations"** para rastrear el consumo de memoria en procesos gráficos y nativos.
+
+![Screenshot 2025-05-05 005604](https://github.com/user-attachments/assets/106cb203-f57d-4730-9b4d-28ab3e685229)
 
 ![2](https://github.com/user-attachments/assets/b603b563-9e56-40ab-9f39-2c6b017b0b7a)
 
