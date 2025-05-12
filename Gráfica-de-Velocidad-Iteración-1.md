@@ -43,10 +43,9 @@ Este resultado refleja:
 
 ## 📷 Gráfica Visual
 
-A continuación se presenta la gráfica de velocidad correspondiente a la Iteración 1. Esta compara visualmente los puntos planificados con los puntos realmente completados:
+A continuación se presenta la gráfica de velocidad correspondiente a la Iteración 1. Esta compara visualmente los Puntos de Historia Estimados con los Puntos de Historia realmente completados:
 
-![ChartGo_20250505040839](https://github.com/user-attachments/assets/54beb819-6ff3-4b3b-8acb-af8e1cbc2c9b)
-
+![ChartGo_20250512015520](https://github.com/user-attachments/assets/40ed1e37-8f82-4fc6-995e-5af78b188334)
 
 ---
 
