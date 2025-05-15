@@ -39,4 +39,5 @@
 * [Reunión semana 8](https://docs.google.com/document/d/1YBV4PI0MDW2r9ab9g1WDQcjHLaQcrBcDWv54O9PvebU/edit?usp=sharing)
 * [Gráfica de Velocidad - Iteración 2](Gráfica-de-Velocidad-Iteración-2)
 * [Reflexión sobre la Estimación - Iteración 2](Reflexión-sobre-la-Estimación-Iteración-2)
+* [Reporte de accesibilidad](Reporte-de-accesibilidad)
 -------------
