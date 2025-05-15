@@ -27,7 +27,6 @@
 * [Reflexión sobre la Estimación - Iteración 1](Reflexión-sobre-la-Estimación-Iteración-1)
 -------------
 #### Sprint 3
-* [Sprint 3](Sprint-3)
 * [Retrospectiva Iteración 2](Retrospectiva-Sprint-2)
 * [Diseño Arquitectónico](Diseño-Arquitectónico3)
 * [APK V1.0.5](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EWLFsNA64ZhCvIAkuu-H8XwBTb2J_qoBSORd7u9Nro9ePA?e=emH4sm)
