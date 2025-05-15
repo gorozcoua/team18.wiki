@@ -1,5 +1,5 @@
 ### Diagrama de componentes
-![image](https://github.com/user-attachments/assets/0d8c2738-8be8-482c-8bfc-b2de4710b9ec)
+![image](https://github.com/user-attachments/assets/ec8f1e95-9284-4712-a691-572409b22acb)
 ### Diagrama de clases
 ![image](https://github.com/user-attachments/assets/fc9a2883-5fc5-46fd-8441-33aefda61575)
 ### Diagrama de paquetes
