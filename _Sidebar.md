@@ -28,4 +28,16 @@
 -------------
 #### Sprint 3
 * [Sprint 3](Sprint-3)
+* [Retrospectiva Iteración 2](Retrospectiva-Sprint-2)
+* [Diseño Arquitectónico](Diseño-Arquitectónico3)
+* [APK V1.0.5](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EWLFsNA64ZhCvIAkuu-H8XwBTb2J_qoBSORd7u9Nro9ePA?e=emH4sm)
+* [Estrategia de pruebas](https://docs.google.com/document/d/1SQOc4tXHvbprap7fqz_fPPYZskUlUx9_/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
+* [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1ItuzRPx0NBNmNuA139vFhEZ90jykP0iY/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
+* [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion3)
+* [Reporte del Perfilamiento de la aplicación](Reporte-Perfilamiento-App3)
+* [Micro-Optimizaciones Implementadas](Micro-Optimizaciones-Implementadas3)
+* [Reunión semana 7](https://docs.google.com/document/d/1YrLUOhT_qlPYiGABj-mV7eaJ0cNh0TAFdOZrRT_Ox-8/edit?usp=sharing)
+* [Reunión semana 8](https://docs.google.com/document/d/1YBV4PI0MDW2r9ab9g1WDQcjHLaQcrBcDWv54O9PvebU/edit?usp=sharing)
+* [Gráfica de Velocidad - Iteración 2](Gráfica-de-Velocidad-Iteración-2)
+* [Reflexión sobre la Estimación - Iteración 2](Reflexión-sobre-la-Estimación-Iteración-2)
 -------------
