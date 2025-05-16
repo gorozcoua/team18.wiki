@@ -11,7 +11,7 @@ Durante la Iteración 2, el equipo planificó el desarrollo de una historia de u
 
 **HU005 – Consultar la información detallada de un álbum**  
 **Descripción:** Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él.  
-**Responsable:** Juan Manuel Bermúdez  
+**Responsable:** Gerardo Orozco  
 **Puntos de historia:** 3  
 **Sprint:** 2  
 **Estado:** ✅ Completada  
