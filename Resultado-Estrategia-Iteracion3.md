@@ -51,7 +51,7 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ---
 
-## ✅ 5. Resultados de pruebas
+## ✅ 5. Resultados de pruebas manuales y e2e
 
 ### 📊 Resumen general:
 
