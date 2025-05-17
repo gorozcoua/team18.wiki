@@ -83,7 +83,7 @@ Se evidencia una navegación correcta en la aplicación sin evidencia de errores
 Se evidencia una navegación correcta en la aplicación sin evidencia de errores durante la prueba de estrés.
 ![image](https://github.com/user-attachments/assets/e01eb08a-e42c-4599-851a-7fc971d5b286)
 ### Rendimiento:
-Se destaca el uso correcto de la estrategia de caché para ahorro de memoria.
+Se destaca el uso correcto de la estrategia de caché para ahorro de memoria en los llamados de red casi nulos.
 ![image](https://github.com/user-attachments/assets/6da3061c-a764-407a-9e85-4bb6ce1829f0)
 ### Accesibilidad:
 Se tomarán en cuenta recomendaciones en el momento de mejorar accesibilidad.
