@@ -88,6 +88,11 @@ Se destaca el uso correcto de la estrategia de caché para ahorro de memoria en 
 ### Accesibilidad:
 Se tomarán en cuenta recomendaciones en el momento de mejorar accesibilidad.
 ![image](https://github.com/user-attachments/assets/b47df0dc-6271-4eac-ba99-9000fdba92c6)
+![image](https://github.com/user-attachments/assets/cc8a5e05-9739-4c3f-94d0-d3d31016e716)
+![image](https://github.com/user-attachments/assets/7afb117b-cdd4-4165-ad4b-3501fef33b1c)
+![image](https://github.com/user-attachments/assets/fa12e38b-7dcf-4820-952d-fea476ecc4f5)
+![image](https://github.com/user-attachments/assets/95ee71f1-16be-4022-b992-4abb143ca561)
+
 
 
 
