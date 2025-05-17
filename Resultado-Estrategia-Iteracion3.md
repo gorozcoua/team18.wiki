@@ -27,7 +27,7 @@ Este informe cubre pruebas funcionales enfocadas en:
 - Consulta del detalle de álbum  
 - Consulta del detalle de un artista
 
-Las pruebas se realizaron en un entorno emulado. No se incluyen pruebas de rendimiento, seguridad ni usabilidad en esta etapa.
+Las pruebas se realizaron en un entorno emulado. Se incluyen pruebas de rendimiento y usabilidad en esta etapa.
 
 ---
 
