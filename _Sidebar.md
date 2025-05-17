@@ -29,7 +29,7 @@
 #### Sprint 3
 * [Retrospectiva Iteración 2](Retrospectiva-Sprint-2)
 * [Diseño Arquitectónico](Diseño-Arquitectónico3)
-* [APK V1.0.6](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EatjfifmGEpIiNHRcdLeChcBL-W1BzBKjry96gSFXi2Fmg?e=eou9Th)
+* [APK V1.0.5](https://uniandes-my.sharepoint.com/:u:/g/personal/g_orozcos_uniandes_edu_co/EatjfifmGEpIiNHRcdLeChcBL-W1BzBKjry96gSFXi2Fmg?e=eou9Th)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1Qzhqsss3gW8tIpypUGS9tzfMIGhaL574/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
 * [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1o7TXYtuzvP3Z-cb8D96x2fcO6rXktKP6/edit?usp=sharing&ouid=107178663627113375893&rtpof=true&sd=true)
 * [Resultado de la Estrategia de pruebas](Resultado-Estrategia-Iteracion3)
