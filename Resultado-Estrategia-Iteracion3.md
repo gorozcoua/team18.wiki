@@ -87,27 +87,27 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 
 
-## 🔎 6. Análisis por funcionalidad
+## 🔎 7. Análisis por funcionalidad
 
-### 🎵 6.1 Catálogo de álbumes
+### 🎵 7.1 Catálogo de álbumes
 - Se validó la correcta carga y presentación del catálogo.
 - La app maneja correctamente escenarios sin conexión.
 
 **Resultado:** ✅ Funcional y estable.
 
-### 🎤 6.2 Listado de artistas
+### 🎤 7.2 Listado de artistas
 - Presenta la información esperada desde el servidor.
 - Flujo negativo controlado apropiadamente.
 
 **Resultado:** ✅ Cumple con los requerimientos.
 
-### 💿 6.3 Detalle de álbum
+### 💿 7.3 Detalle de álbum
 - Visualización de contenido sin errores.
 - Navegación fluida.
 
 **Resultado:** ✅ Funcional.
 
-### 👤 6.4 Detalle de un artista
+### 👤 7.4 Detalle de un artista
 - Nueva funcionalidad integrada exitosamente.
 - Se mostró toda la información relevante.
 
@@ -115,7 +115,7 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ---
 
-## 📝 7. Observaciones
+## 📝 8. Observaciones
 
 - La aplicación respondió de manera consistente en todos los escenarios.
 - No se presentaron fallos ni cierres inesperados.
@@ -124,7 +124,7 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ---
 
-## 💡 8. Recomendaciones
+## 💡 9. Recomendaciones
 
 1. Ejecutar pruebas en dispositivos físicos para validar experiencia real de usuario.  
 2. Incluir pruebas automatizadas para cubrir regresiones futuras.  
@@ -132,7 +132,7 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ---
 
-## 📘 9. Conclusión
+## 📘 10. Conclusión
 
 La versión **V1.0.5** de la aplicación **Vinilos** ha superado exitosamente todos los escenarios de prueba definidos para esta iteración. La funcionalidad recién incorporada para consultar el detalle de un artista se comportó correctamente.
 
