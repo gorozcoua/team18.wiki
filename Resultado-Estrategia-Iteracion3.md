@@ -27,7 +27,8 @@ Este informe cubre pruebas funcionales enfocadas en:
 - Consulta del detalle de álbum  
 - Consulta del detalle de un artista
 
-Las pruebas manuales y e2e se realizaron en un entorno emulado. Se incluyen pruebas de rendimiento y accesibilidad utilizando firebase en esta etapa.
+Las pruebas manuales y e2e se realizaron en un entorno emulado. 
+Se incluyen pruebas de rendimiento y accesibilidad utilizando firebase en esta etapa.
 
 ---
 
