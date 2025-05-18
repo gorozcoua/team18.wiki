@@ -91,8 +91,9 @@
 
 ### 📸 Evidencia visual
 <div style="text-align: center;">
-  <img src="https://github.com/user-attachments/assets/8a6f749d-6a78-4ded-a575-1b632ec262a2" width="300" alt="Texto truncado">
+  <img src=![HU004 - Incidencia 1](https://github.com/user-attachments/assets/cfb8ac75-e1d2-49ef-aa54-8d58561e6f31)"" width="300" alt="Texto truncado">
 </div>
+![HU004 - Incidencia 1](https://github.com/user-attachments/assets/cfb8ac75-e1d2-49ef-aa54-8d58561e6f31)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Ubicación | Impacto |
