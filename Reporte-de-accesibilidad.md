@@ -1,99 +1,98 @@
 # Reporte Consolidado de Accesibilidad - Proyecto Vinilos
 
 ## Tabla de Contenidos
-1. [HU001: Consultar catálogo de álbumes](#hu001-consultar-catálogo-de-álbumes)
-2. [HU002: Consultar información detallada de un álbum](#hu002-consultar-información-detallada-de-un-álbum)
-3. [HU003: Consultar el listado de artistas](#hu003-consultar-el-listado-de-artistas)
-4. [HU004: Consultar información detallada de un artista](#hu004-consultar-información-detallada-de-un-artista)
-5. [Recomendaciones Generales](#recomendaciones-generales)
+1. [HU001: Consultar catálogo de álbumes](#hu001)
+2. [HU002: Consultar información de álbum](#hu002)
+3. [HU003: Consultar listado de artistas](#hu003)
+4. [HU004: Consultar información de artista](#hu004)
+5. [Recomendaciones generales](#recomendaciones)
 
 ---
 
+<a name="hu001"></a>
 ## HU001: Consultar catálogo de álbumes
 
-**Resumen**: Como usuario visitante, quiero navegar por el catálogo de álbumes para seleccionar los que más me interesan.
+**Descripción**: Navegación por el catálogo de álbumes para selección
 
 ### 📸 Evidencia visual
-
-*Descripción: Bajo contraste en imagen de álbum (1.19:1)*
-
-
-
-![HU001 - Incidencia 1](https://github.com/user-attachments/assets/714a7268-b645-4bdf-8d59-8277893877f5)
-![HU001 - Incidencia 2](https://github.com/user-attachments/assets/88298cf7-011a-4a27-b9de-4f4b65245d3f)
-![HU001 - Incidencia 3](https://github.com/user-attachments/assets/72813c53-0422-477b-aed6-a388fe12790a)
-![HU001 - Incidencia 4](https://github.com/user-attachments/assets/917b0436-ca99-480b-aa42-881a629ab8b0)
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/714a7268-b645-4bdf-8d59-8277893877f5" width="200" alt="Incidencia 1 - Contraste 1.19:1">
+  <img src="https://github.com/user-attachments/assets/88298cf7-011a-4a27-b9de-4f4b65245d3f" width="200" alt="Incidencia 2 - Contraste 2.23:1">
+  <img src="https://github.com/user-attachments/assets/72813c53-0422-477b-aed6-a388fe12790a" width="200" alt="Incidencia 3 - Color inválido">
+  <img src="https://github.com/user-attachments/assets/917b0436-ca99-480b-aa42-881a629ab8b0" width="200" alt="Incidencia 4 - Contraste 2.43:1">
+</div>
 
 ### 🔍 Incidencias detectadas
-| Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
-|----------|----------|------------------|--------------------|-------------------|
-| `album_image` | Contraste muy bajo | 1.19:1 | 3.00:1 | Primer plano: `#C5C7B9`, Fondo: `#D6D8CB` |
-| `album_image` | Contraste insuficiente | 2.23:1 | 3.00:1 | Primer plano: `#454746`, Fondo: `#000100` |
-| `album_image` | Color inválido y bajo contraste | 1.62:1 | 3.00:1 | Primer plano: `#1ASE12` (inválido), Fondo: `#070D0D` |
-| `album_image` | Contraste inferior al recomendado | 2.43:1 | 3.00:1 | Primer plano: `#2D5261`, Fondo: `#010504` |
+| Elemento | Problema | Contraste | Colores |
+|----------|----------|-----------|---------|
+| `album_image` | Contraste muy bajo | 1.19:1 | `#C5C7B9`/`#D6D8CB` |
+| `album_image` | Contraste insuficiente | 2.23:1 | `#454746`/`#000100` |
+| `album_image` | Color inválido | 1.62:1 | `#1ASE12`/`#070D0D` |
+| `album_image` | Contraste bajo | 2.43:1 | `#2D5261`/`#010504` |
 
 ### 💡 Sugerencias
-1. **Corrección prioritaria** del elemento con contraste 1.19:1
-   - Reemplazar combinación actual por:
-     - `#FFFFFF` sobre `#2D5261` (contraste 6.8:1)
-     - `#000000` sobre `#F5F5F5` (contraste 16.8:1)
+- Reemplazar combinaciones problemáticas
+- Establecer mínimo 3:1 para elementos no textuales
+- Corregir código de color inválido
 
 ---
 
-## HU002: Consultar información detallada de un álbum
+<a name="hu002"></a>
+## HU002: Consultar información de álbum
 
-**Resumen**: Como usuario visitante, quiero ver detalles completos de un álbum (título, canciones, género, sello).
+**Descripción**: Visualización de detalles completos de álbumes
 
 ### 📸 Evidencia visual
-![HU002 - Incidencia 1](https://github.com/user-attachments/assets/808920ab-bcd5-4df1-ac25-36e570b2b83c) 
-*Descripción: Texto con contraste insuficiente (3.24:1)*
-
-![HU002 - Incidencia 2](https://github.com/user-attachments/assets/b6460ab6-d426-42f0-8126-e7390d16a90f)
-*Descripción: Texto truncado en área fija*
-
-![HU002 - Incidencia 3](https://github.com/user-attachments/assets/dbdc6614-b576-499c-b711-d84492b46ba1)
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/808920ab-bcd5-4df1-ac25-36e570b2b83c" width="200" alt="Contraste texto 3.24:1">
+  <img src="https://github.com/user-attachments/assets/b6460ab6-d426-42f0-8126-e7390d16a90f" width="200" alt="Texto truncado">
+  <img src="https://github.com/user-attachments/assets/dbdc6614-b576-499c-b711-d84492b46ba1" width="200" alt="Ajuste texto">
+</div>
 
 ### 🔍 Incidencias detectadas
-| Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
-|----------|----------|------------------|--------------------|-------------------|
-| `album_detail_relea...` | Contraste insuficiente en texto | 3.24:1 | 4.50:1 | Texto: `#666666`, Fondo: `#141218` |
-| ViewGroup (coords) | Texto truncado | - | - | Área: `[136,1480][474,1818]` |
-| ViewGroup (coords) | Texto no adaptable | - | - | Área: `[520,1480][858,1818]` |
+| Elemento | Problema | Contraste | Área afectada |
+|----------|----------|-----------|---------------|
+| `album_detail` | Contraste texto | 3.24:1 | Texto: `#666666` |
+| ViewGroup | Texto truncado | - | `[136,1480][474,1818]` |
+| ViewGroup | Texto no adaptable | - | `[520,1480][858,1818]` |
 
 ### 💡 Sugerencias
-1. **Mejoras de contraste**:
-   - Cambiar texto a `#868686` (4.6:1)
-   - Alternativa óptima: `#FFFFFF` (15.9:1)
+- Aumentar contraste a mínimo 4.5:1
+- Permitir expansión vertical del texto
+- Implementar scroll para contenido extenso
 
 ---
 
-## HU003: Consultar el listado de artistas
+<a name="hu003"></a>
+## HU003: Consultar listado de artistas
 
-**Resumen**: Como usuario visitante, quiero ver un listado completo de artistas disponibles.
+**Descripción**: Visualización de artistas disponibles
 
 ### 📸 Evidencia visual
-![HU003](https://github.com/user-attachments/assets/65d68bf7-ea66-47d5-8c75-60f23bfa2529)
-*Descripción: Bajo contraste en imágenes de artistas (2.38:1)*
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/65d68bf7-ea66-47d5-8c75-60f23bfa2529" width="300" alt="Contraste imágenes 2.38:1">
+</div>
 
 ### 🔍 Incidencias detectadas
-| Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
-|----------|----------|------------------|--------------------|-------------------|
-| `musician_image` | Bajo contraste en imágenes | 2.38:1 | 3.00:1 | Primer plano: `#7F6554`, Fondo: `#29333C` |
+| Elemento | Problema | Contraste | Colores |
+|----------|----------|-----------|---------|
+| `musician_image` | Bajo contraste | 2.38:1 | `#7F6554`/`#29333C` |
 
 ### 💡 Sugerencias
-1. **Ajustes visuales**:
-   - Opción 1: Fondo `#1A1F24` (3.2:1)
-   - Opción 2: Primer plano `#9E7D68` (3.1:1)
+- Ajustar combinación de colores
+- Crear componente estándar accesible
 
 ---
 
-## HU004: Consultar información detallada de un artista
+<a name="hu004"></a>
+## HU004: Consultar información de artista
 
-**Resumen**: Como usuario visitante, quiero ver información detallada de un artista (biografía, datos relevantes).
+**Descripción**: Visualización de detalles de artistas
 
-### 📸 Evidencia visual 
-![HU004 - Incidencia 1](https://github.com/user-attachments/assets/8a6f749d-6a78-4ded-a575-1b632ec262a2)
-*Descripción: Texto de biografía truncado*
+### 📸 Evidencia visual
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/8a6f749d-6a78-4ded-a575-1b632ec262a2" width="300" alt="Texto truncado">
+</div>
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Ubicación | Impacto |
@@ -101,13 +100,13 @@
 | ViewGroup | Texto truncado | `[136,1389][474,1727]` | Información incompleta |
 
 ### 💡 Sugerencias
-1. **Mejoras de diseño**:
-   - Contenedores expansibles
-   - Botón "Mostrar más/menos" para biografías largas
+- Implementar contenedores expansibles
+- Añadir control "Mostrar más/menos"
 
 ---
 
-## Recomendación General
+<a name="recomendaciones"></a>
+## 🔧 Recomendaciones generales
 
 ### Establecer una estrategia de Diseño Accesible
 **Guía de estilo unificada**:
