@@ -75,13 +75,13 @@ Las pruebas fueron ejecutadas manualmente y documentadas con sus respectivos res
 
 ## ✅ 6. Resultados de pruebas de reconocimiento firebase
 ### Resumen general:
-Se evidencia una navegación correcta en la aplicación sin evidencia de errores durante la prueba de estrés.
+Se evidencia una navegación correcta en la aplicación sin errores durante la prueba de estrés.
 ![image](https://github.com/user-attachments/assets/7985d471-e1de-48b6-b19f-b58d67a08417)
 ### Registros:
-Se evidencia una navegación correcta en la aplicación sin evidencia de errores durante la prueba de estrés.
+Se evidencia una navegación correcta en la aplicación sin errores durante la prueba de estrés.
 ![image](https://github.com/user-attachments/assets/7a7b8a35-2d88-4a72-a891-c55137cb65bf)
 ### Capturas de pantalla:
-Se evidencia una navegación correcta en la aplicación sin evidencia de errores durante la prueba de estrés.
+Se evidencia una navegación correcta en la aplicación sin errores durante la prueba de estrés.
 ![image](https://github.com/user-attachments/assets/e01eb08a-e42c-4599-851a-7fc971d5b286)
 ### Rendimiento:
 Se destaca el uso correcto de la estrategia de caché para ahorro de memoria en los llamados de red casi nulos.
