@@ -15,13 +15,7 @@
 **Descripción**: Navegación por el catálogo de álbumes para selección
 
 ### 📸 Evidencia visual
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="![HU001 - Incidencia 1](https://github.com/user-attachments/assets/0ca1e09a-d6ec-4f9b-8944-c6d06748c86c)" width="200" alt="Incidencia 1 - Contraste 1.19:1">
-  <img src="![HU001 - Incidencia 2](https://github.com/user-attachments/assets/7676b90c-933b-4200-9ebe-22726fd8dec3)
-" width="200" alt="Incidencia 2 - Contraste 2.23:1">
-  <img src="![HU001 - Incidencia 3](https://github.com/user-attachments/assets/1dfe69c3-b188-4706-9a2f-6e2a2ec9817c)" width="200" alt="Incidencia 3 - Color inválido">
-  <img src="![HU001 - Incidencia 4](https://github.com/user-attachments/assets/5d4053dd-fabb-4c11-ab89-b211666d2da5)" width="200" alt="Incidencia 4 - Contraste 2.43:1">
-</div>
+![HU001](https://github.com/user-attachments/assets/ced85c6c-8aff-481d-ac40-7268b5863109)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Colores |
@@ -44,11 +38,7 @@
 **Descripción**: Visualización de detalles completos de álbumes
 
 ### 📸 Evidencia visual
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="![HU002 - Incidencia 1](https://github.com/user-attachments/assets/812d3ede-a22d-4abc-a574-60284e583d0d)" width="200" alt="Contraste texto 3.24:1">
-  <img src="![HU002 - Incidencia 1](https://github.com/user-attachments/assets/812d3ede-a22d-4abc-a574-60284e583d0d)" width="200" alt="Texto truncado">
-  <img src="![HU002 - Incidencia 3](https://github.com/user-attachments/assets/24be2ab9-5a33-440c-98da-0d65f2dcaa8c)" width="200" alt="Ajuste texto">
-</div>
+![HU002](https://github.com/user-attachments/assets/e134ada5-e92c-4248-bb39-9a95db1243f7)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Área afectada |
@@ -70,9 +60,7 @@
 **Descripción**: Visualización de artistas disponibles
 
 ### 📸 Evidencia visual
-<div style="text-align: center;">
-  <img src="![HU003 - INCIDENCIA 1](https://github.com/user-attachments/assets/350348aa-c65b-4403-bdd4-b79bafcc8a88)" width="300" alt="Contraste imágenes 2.38:1">
-</div>
+![HU003](https://github.com/user-attachments/assets/7670e754-6d21-412b-9296-43edf3530666)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Colores |
@@ -91,10 +79,7 @@
 **Descripción**: Visualización de detalles de artistas
 
 ### 📸 Evidencia visual
-<div style="text-align: center;">
-  <img src=![HU004 - Incidencia 1](https://github.com/user-attachments/assets/cfb8ac75-e1d2-49ef-aa54-8d58561e6f31)"" width="300" alt="Texto truncado">
-</div>
-![HU004 - Incidencia 1](https://github.com/user-attachments/assets/cfb8ac75-e1d2-49ef-aa54-8d58561e6f31)
+![HU004](https://github.com/user-attachments/assets/82480890-1930-4bf4-aa04-fe5c47dc4bd7)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Ubicación | Impacto |
