@@ -15,7 +15,9 @@
 **Descripción**: Navegación por el catálogo de álbumes para selección
 
 ### 📸 Evidencia visual
-![HU001](https://github.com/user-attachments/assets/ced85c6c-8aff-481d-ac40-7268b5863109)
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0;">
+  <img src="https://github.com/user-attachments/assets/ced85c6c-8aff-481d-ac40-7268b5863109" width="150" style="border: 1px solid #ddd; border-radius: 4px;" alt="Incidencia contraste álbumes">
+</div>
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Colores |
@@ -38,7 +40,9 @@
 **Descripción**: Visualización de detalles completos de álbumes
 
 ### 📸 Evidencia visual
-![HU002](https://github.com/user-attachments/assets/e134ada5-e92c-4248-bb39-9a95db1243f7)
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0;">
+  <img src="https://github.com/user-attachments/assets/e134ada5-e92c-4248-bb39-9a95db1243f7" width="150" style="border: 1px solid #ddd; border-radius: 4px;" alt="Incidencia texto álbum">
+</div>
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Área afectada |
@@ -60,7 +64,9 @@
 **Descripción**: Visualización de artistas disponibles
 
 ### 📸 Evidencia visual
-![HU003](https://github.com/user-attachments/assets/7670e754-6d21-412b-9296-43edf3530666)
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0;">
+  <img src="https://github.com/user-attachments/assets/7670e754-6d21-412b-9296-43edf3530666" width="150" style="border: 1px solid #ddd; border-radius: 4px;" alt="Incidencia artistas">
+</div>
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste | Colores |
@@ -79,7 +85,9 @@
 **Descripción**: Visualización de detalles de artistas
 
 ### 📸 Evidencia visual
-![HU004](https://github.com/user-attachments/assets/82480890-1930-4bf4-aa04-fe5c47dc4bd7)
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0;">
+  <img src="https://github.com/user-attachments/assets/82480890-1930-4bf4-aa04-fe5c47dc4bd7" width="150" style="border: 1px solid #ddd; border-radius: 4px;" alt="Incidencia artista">
+</div>
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Ubicación | Impacto |
@@ -95,16 +103,16 @@
 <a name="recomendaciones"></a>
 ## 🔧 Recomendaciones generales
 
-### Establecer una estrategia de Diseño Accesible
-**Guía de estilo unificada**:
-- Establecer una paleta de colores con contraste mínimo de 4.5:1 para texto y 3:1 para elementos gráficos
-- Definir tipografía accesible: tamaño mínimo de 16px para contenido principal, con peso de fuente de 400 mínimo
-- Crear componentes reutilizables con:
-  - Áreas táctiles mínimas de 48x48dp
-  - Espaciado adecuado entre elementos (mínimo 8dp)
-  - Estados visuales claros para elementos interactivos
+**Diseño Accesible**:
+- Paleta con contraste mínimo 4.5:1 (texto) y 3:1 (gráficos)
+- Tipografía accesible (16px mínimo, peso 400)
+- Componentes con áreas táctiles de 48x48dp
 
-**Sistema de diseño**:
-- Implementar un modo de alto contraste como opción configurable
-- Garantizar que todos los iconos tengan alternativa textual
-- Establecer un orden lógico de lectura para tecnología asistiva
+**Validación**:
+- Pruebas de contraste y zoom 200%
+- Test con lectores de pantalla
+- Checklist de accesibilidad
+
+**Herramientas**:
+- [WAVE Evaluation Tool](https://wave.webaim.org/)
+- [Contrast Checker](https://webaim.org/resources/contrastchecker/)
