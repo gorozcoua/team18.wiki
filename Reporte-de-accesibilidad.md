@@ -1,4 +1,4 @@
-# Reporte Consolidado de Accesibilidad - Proyecto Vinilos
+# Reporte de Accesibilidad - Proyecto Vinilos
 
 ## Tabla de Contenidos
 1. [HU001: Consultar catálogo de álbumes](#hu001)
