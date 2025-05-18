@@ -8,7 +8,7 @@
 5. [Recomendaciones generales](#recomendaciones)
 
 ---
-Puede consultar la evidencia visual detallada de las incidencias presentadas en este reporte en esta carpeta Drive: https://drive.google.com/drive/folders/1US8VpLdVFBwWUEklprHiuNHJVcoNubOC?usp=sharing
+Puede consultar la evidencia visual detallada de las incidencias presentadas en este reporte en la siguiente carpeta Drive: https://drive.google.com/drive/folders/1US8VpLdVFBwWUEklprHiuNHJVcoNubOC?usp=sharing
 ---
 
 <a name="hu001"></a>
