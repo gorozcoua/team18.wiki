@@ -1,5 +1,15 @@
 # Reporte de Accesibilidad - Proyecto Vinilos
 
+## 📋 Información general del Reporte
+| **Campo**               | **Detalle**                                                                 |
+|-------------------------|-----------------------------------------------------------------------------|
+| **Fecha de realización** | 17 de mayo de 2025                                                         |
+| **Persona ejecutora**     | Juan Bermudez            |
+| **Herramienta usada**   | Accessibility Scanner v2.4.1 (Google)                                      |
+| **Dispositivo de prueba** | Modelo: Samsung Galaxy S22 Ultra, Sistema operativo: Android 13                           |
+| **Versión app**         | Vinilos 1.0.5                                                   |
+
+
 ## Tabla de Contenidos
 1. [HU001: Consultar catálogo de álbumes](#hu001)
 2. [HU002: Consultar información de álbum](#hu002)
