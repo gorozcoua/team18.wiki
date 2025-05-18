@@ -9,6 +9,18 @@
 | **Dispositivo de prueba** | Modelo: Samsung Galaxy S22 Ultra, Sistema operativo: Android 13                           |
 | **Versión app**         | Vinilos 1.0.5                                                   |
 
+## 🎯 Objetivo del Análisis
+Garantizar que la aplicación cumple con los estándares WCAG 2.1 nivel AA y las pautas de accesibilidad de Android, enfocándose en:
+- Contraste adecuado para usuarios con baja visión
+- Navegación coherente para tecnología asistiva
+- Adaptabilidad a diferentes configuraciones de accesibilidad
+
+## 🔍 Metodología
+1. **Pruebas manuales**:
+   - Revisión de todos los componentes visuales
+   - Validación de flujos principales
+2. **Herramientas automáticas**:
+   - Accessibility Scanner para análisis de contraste y tamaño
 
 ## Tabla de Contenidos
 1. [HU001: Consultar catálogo de álbumes](#hu001)
