@@ -16,10 +16,11 @@
 
 ### 📸 Evidencia visual
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/714a7268-b645-4bdf-8d59-8277893877f5" width="200" alt="Incidencia 1 - Contraste 1.19:1">
-  <img src="https://github.com/user-attachments/assets/88298cf7-011a-4a27-b9de-4f4b65245d3f" width="200" alt="Incidencia 2 - Contraste 2.23:1">
-  <img src="https://github.com/user-attachments/assets/72813c53-0422-477b-aed6-a388fe12790a" width="200" alt="Incidencia 3 - Color inválido">
-  <img src="https://github.com/user-attachments/assets/917b0436-ca99-480b-aa42-881a629ab8b0" width="200" alt="Incidencia 4 - Contraste 2.43:1">
+  <img src="![HU001 - Incidencia 1](https://github.com/user-attachments/assets/0ca1e09a-d6ec-4f9b-8944-c6d06748c86c)" width="200" alt="Incidencia 1 - Contraste 1.19:1">
+  <img src="![HU001 - Incidencia 2](https://github.com/user-attachments/assets/7676b90c-933b-4200-9ebe-22726fd8dec3)
+" width="200" alt="Incidencia 2 - Contraste 2.23:1">
+  <img src="![HU001 - Incidencia 3](https://github.com/user-attachments/assets/1dfe69c3-b188-4706-9a2f-6e2a2ec9817c)" width="200" alt="Incidencia 3 - Color inválido">
+  <img src="![HU001 - Incidencia 4](https://github.com/user-attachments/assets/5d4053dd-fabb-4c11-ab89-b211666d2da5)" width="200" alt="Incidencia 4 - Contraste 2.43:1">
 </div>
 
 ### 🔍 Incidencias detectadas
@@ -44,9 +45,9 @@
 
 ### 📸 Evidencia visual
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/808920ab-bcd5-4df1-ac25-36e570b2b83c" width="200" alt="Contraste texto 3.24:1">
-  <img src="https://github.com/user-attachments/assets/b6460ab6-d426-42f0-8126-e7390d16a90f" width="200" alt="Texto truncado">
-  <img src="https://github.com/user-attachments/assets/dbdc6614-b576-499c-b711-d84492b46ba1" width="200" alt="Ajuste texto">
+  <img src="![HU002 - Incidencia 1](https://github.com/user-attachments/assets/812d3ede-a22d-4abc-a574-60284e583d0d)" width="200" alt="Contraste texto 3.24:1">
+  <img src="![HU002 - Incidencia 1](https://github.com/user-attachments/assets/812d3ede-a22d-4abc-a574-60284e583d0d)" width="200" alt="Texto truncado">
+  <img src="![HU002 - Incidencia 3](https://github.com/user-attachments/assets/24be2ab9-5a33-440c-98da-0d65f2dcaa8c)" width="200" alt="Ajuste texto">
 </div>
 
 ### 🔍 Incidencias detectadas
@@ -70,7 +71,7 @@
 
 ### 📸 Evidencia visual
 <div style="text-align: center;">
-  <img src="https://github.com/user-attachments/assets/65d68bf7-ea66-47d5-8c75-60f23bfa2529" width="300" alt="Contraste imágenes 2.38:1">
+  <img src="![HU003 - INCIDENCIA 1](https://github.com/user-attachments/assets/350348aa-c65b-4403-bdd4-b79bafcc8a88)" width="300" alt="Contraste imágenes 2.38:1">
 </div>
 
 ### 🔍 Incidencias detectadas
