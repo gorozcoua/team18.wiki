@@ -13,6 +13,17 @@
 
 **Resumen**: Como usuario visitante, quiero navegar por el catálogo de álbumes para seleccionar los que más me interesan.
 
+### 📸 Evidencia visual
+
+*Descripción: Bajo contraste en imagen de álbum (1.19:1)*
+
+
+
+![HU001 - Incidencia 1](https://github.com/user-attachments/assets/714a7268-b645-4bdf-8d59-8277893877f5)
+![HU001 - Incidencia 2](https://github.com/user-attachments/assets/88298cf7-011a-4a27-b9de-4f4b65245d3f)
+![HU001 - Incidencia 3](https://github.com/user-attachments/assets/72813c53-0422-477b-aed6-a388fe12790a)
+![HU001 - Incidencia 4](https://github.com/user-attachments/assets/917b0436-ca99-480b-aa42-881a629ab8b0)
+
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
 |----------|----------|------------------|--------------------|-------------------|
@@ -27,19 +38,20 @@
      - `#FFFFFF` sobre `#2D5261` (contraste 6.8:1)
      - `#000000` sobre `#F5F5F5` (contraste 16.8:1)
 
-2. **Revisión de paleta de colores**:
-   - Establecer combinaciones que cumplan mínimo 3:1 para imágenes
-   - Corregir código de color inválido (`#1ASE12`)
-
-3. **Validación**:
-   - Usar [Colorable](https://colorable.jxnblk.com/) para pruebas de contraste
-   - Implementar pruebas automatizadas
-
 ---
 
 ## HU002: Consultar información detallada de un álbum
 
 **Resumen**: Como usuario visitante, quiero ver detalles completos de un álbum (título, canciones, género, sello).
+
+### 📸 Evidencia visual
+![HU002 - Incidencia 1](https://github.com/user-attachments/assets/808920ab-bcd5-4df1-ac25-36e570b2b83c) 
+*Descripción: Texto con contraste insuficiente (3.24:1)*
+
+![HU002 - Incidencia 2](https://github.com/user-attachments/assets/b6460ab6-d426-42f0-8126-e7390d16a90f)
+*Descripción: Texto truncado en área fija*
+
+![HU002 - Incidencia 3](https://github.com/user-attachments/assets/dbdc6614-b576-499c-b711-d84492b46ba1)
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
@@ -53,16 +65,15 @@
    - Cambiar texto a `#868686` (4.6:1)
    - Alternativa óptima: `#FFFFFF` (15.9:1)
 
-2. **Ajuste de layouts**:
-   - Permitir expansión vertical del texto
-   - Implementar scroll para contenido extenso
-   - Garantizar márgenes mínimos de 40px
-
 ---
 
 ## HU003: Consultar el listado de artistas
 
 **Resumen**: Como usuario visitante, quiero ver un listado completo de artistas disponibles.
+
+### 📸 Evidencia visual
+![HU003](https://github.com/user-attachments/assets/65d68bf7-ea66-47d5-8c75-60f23bfa2529)
+*Descripción: Bajo contraste en imágenes de artistas (2.38:1)*
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Contraste Actual | Contraste Sugerido | Colores Afectados |
@@ -74,17 +85,15 @@
    - Opción 1: Fondo `#1A1F24` (3.2:1)
    - Opción 2: Primer plano `#9E7D68` (3.1:1)
 
-2. **Componente estándar**:
-   - Crear `ArtistCard` con:
-     - Contraste garantizado
-     - Tamaño mínimo 48x48dp
-     - Etiquetas accesibles
-
 ---
 
 ## HU004: Consultar información detallada de un artista
 
 **Resumen**: Como usuario visitante, quiero ver información detallada de un artista (biografía, datos relevantes).
+
+### 📸 Evidencia visual 
+![HU004 - Incidencia 1](https://github.com/user-attachments/assets/8a6f749d-6a78-4ded-a575-1b632ec262a2)
+*Descripción: Texto de biografía truncado*
 
 ### 🔍 Incidencias detectadas
 | Elemento | Problema | Ubicación | Impacto |
@@ -95,33 +104,21 @@
 1. **Mejoras de diseño**:
    - Contenedores expansibles
    - Botón "Mostrar más/menos" para biografías largas
-   - Longitud de párrafos ideal (3-5 líneas)
-
-2. **Formato de datos**:
-   - Fechas completas ("9 de agosto")
-   - Etiquetas claras para datos numéricos
 
 ---
 
-## Recomendaciones Generales
+## Recomendación General
 
-1. **Estandarización**:
-   - Crear guía de estilo accesible
-   - Definir paleta de colores WCAG-compliant
-   - Establecer componentes reutilizables
+### Establecer una estrategia de Diseño Accesible
+**Guía de estilo unificada**:
+- Establecer una paleta de colores con contraste mínimo de 4.5:1 para texto y 3:1 para elementos gráficos
+- Definir tipografía accesible: tamaño mínimo de 16px para contenido principal, con peso de fuente de 400 mínimo
+- Crear componentes reutilizables con:
+  - Áreas táctiles mínimas de 48x48dp
+  - Espaciado adecuado entre elementos (mínimo 8dp)
+  - Estados visuales claros para elementos interactivos
 
-2. **Pruebas**:
-   - Validar con:
-     - Tamaños de fuente grandes
-     - Dispositivos pequeños (320dp)
-     - Usuarios con discapacidad visual
-
-3. **Recursos**:
-   - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-   - [Guía WCAG 2.1](https://www.w3.org/TR/WCAG21/)
-   - [Material Design Accessibility](https://material.io/design/usability/accessibility.html)
-
-**Priorización**:
-1. Problemas de contraste crítico (< 3:1)
-2. Texto truncado/inaccesible
-3. Consistencia en formatos
+**Sistema de diseño**:
+- Implementar un modo de alto contraste como opción configurable
+- Garantizar que todos los iconos tengan alternativa textual
+- Establecer un orden lógico de lectura para tecnología asistiva
