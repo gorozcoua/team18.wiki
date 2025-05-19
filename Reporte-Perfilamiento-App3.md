@@ -1,106 +1,114 @@
-# 📊 Informe de Perfilamiento de Aplicación – Proyecto: Vinilos
-
-**Fecha de Análisis:** 5 de mayo de 2025  
+# 📊 Informe de Perfilamiento de Aplicación – Proyecto: Vinilos  
+**Fecha de Análisis:** 19 de mayo de 2025  
 **Dispositivo de Prueba:** Pixel 7 – Android API 36  
-**Herramientas Utilizadas:** Android Studio Profiler (CPU, Heap Dump, Native Memory)  
-**Nombre del Proyecto:** `vinilos`
+**Herramientas Utilizadas:** Android Studio Profiler (CPU, Threads, Memory, VSync tracing)  
+**Nombre del Proyecto:** vinilos  
 
 ---
 
-## 1. 🔍 Análisis de Uso de CPU
+## 1. 🔍 Análisis de Uso de CPU y Hilos  
+**✔ Metodología**  
+Se utilizó el Android Studio Profiler para monitorear el uso de CPU, cantidad y actividad de hilos durante la ejecución normal de la aplicación.
+![4](https://github.com/user-attachments/assets/e2277eae-d0b8-4a03-971d-bdf7749fb449)
+![8](https://github.com/user-attachments/assets/c192ad5d-62a4-41c9-ad52-5b24134c3081)
 
-### ✔ Metodología
-Se utilizó la herramienta **"Find CPU Hotspots"** para detectar métodos de Java/Kotlin con mayor uso de CPU durante la ejecución normal de la aplicación.
+**📌 Observaciones Principales**  
+- Uso de CPU mayormente bajo con un pico al inicio (~28s), sin alcanzar el 100%.  
+- Se detectaron **42 hilos activos**, cifra elevada para una app promedio, indicando posible sobrecarga o mala gestión de concurrencia.  
+- Hilos destacados incluyen `RenderThread`, `example.vinilos` (hilo principal) y varios hilos de red (`OkHttp`, `ConscriptStats`, `DefaultDispatchers`).  
 
-![Screenshot 2025-05-05 005843](https://github.com/user-attachments/assets/c39e0208-c38d-43cb-83ac-28d846d8bf92)
-
-![1](https://github.com/user-attachments/assets/98ba1799-8d08-48dd-afe7-e1fd80f8726b)
-
-### 📌 Observaciones Principales
-
-- Carga constante en el hilo principal (`main`), con múltiples picos de procesamiento.
-- El método `loopOnce()` del `Looper` destaca con **58,813,747 μs**, lo que indica procesamiento repetitivo o tareas pesadas en el hilo de la UI.
-- Métodos como `nextLegacy()`, `nativePollOnce()` y `dispatchMessage()` también muestran alta actividad.
-- `dispatchMessage()` consume el **51.33% del tiempo hijo** de `loopOnce()`, lo cual revela que los mensajes/callbacks en la UI son costosos.
-
-### ✅ Recomendaciones
-
-- Revisar qué tareas se ejecutan en los `Handlers` o callbacks de UI.
-- Externalizar operaciones pesadas del hilo principal usando `Coroutine`, `ExecutorService`, o `WorkManager`.
-- Usar herramientas como `StrictMode` para identificar operaciones bloqueantes.
+**✅ Recomendaciones**  
+- Revisar y limitar la creación excesiva de hilos.  
+- Externalizar tareas pesadas del hilo principal usando coroutines o servicios en segundo plano.  
+- Utilizar StrictMode para detectar operaciones bloqueantes en el hilo UI.
 
 ---
 
-## 2. 🧠 Análisis de Memoria Nativa
+## 2. 🧠 Análisis de Cuellos de Botella en CPU  
+**✔ Metodología**  
+Se empleó la función “CPU Profiler” para identificar métodos con mayor consumo de tiempo CPU, enfocándose en la pila de llamadas.
+![5](https://github.com/user-attachments/assets/6a52df29-085a-413e-ad52-b7715e08ddbc)
 
-### ✔ Metodología
-Se usó el perfilador de **"Native Allocations"** para rastrear el consumo de memoria en procesos gráficos y nativos.
+**📌 Observaciones Principales**  
+- El método `nativePollOnce()` dentro del ciclo `loopOnce()` de `android.os.Looper` consume tiempo significativo.  
+- Funciones relacionadas con eventos de interfaz (`dispatchInputEvent`, `dispatchVsync`) también tienen alta actividad.  
+- Se evidencian procesos intensivos en el hilo principal, posiblemente afectando la fluidez.
 
-![Screenshot 2025-05-05 005604](https://github.com/user-attachments/assets/106cb203-f57d-4730-9b4d-28ab3e685229)
-
-![2](https://github.com/user-attachments/assets/b603b563-9e56-40ab-9f39-2c6b017b0b7a)
-
-### 📌 Observaciones Principales
-
-- El hilo `android.ui.renderthread.RenderThread` muestra uso intensivo de memoria nativa.
-- Actividad frecuente de métodos como `CanvasContext::draw()`, `GrDirectContext::flushSurfaces()` y funciones de OpenGL (`glBufferData`).
-- Alta asignación de memoria a través de `malloc`, `operator new`, y elementos de Skia (`SkDrawable`, `SkCanvas`, `GrRenderTask`).
-- Indicios de dibujado excesivo o poco optimizado en la UI.
-
-### ✅ Recomendaciones
-
-- Evitar redibujos innecesarios, revisando llamadas a `invalidate()` o `requestLayout()`.
-- Optimizar el uso de `Canvas`, `Bitmap` y otras operaciones gráficas.
-- Utilizar bibliotecas como **Glide** o **Coil** para gestión de imágenes eficiente.
+**✅ Recomendaciones**  
+- Revisar callbacks y eventos de UI para externalizar operaciones pesadas.  
+- Optimizar manejo de eventos y sincronización de pantalla.  
 
 ---
 
-## 3. 🗃 Análisis de Heap Dump
+## 3. 🖼️ Análisis de Carga de Recursos y Frames Irregulares  
+**✔ Metodología**  
+Uso de análisis de frames y trazado VSync para detectar cuadros janky (con retrasos >16 ms).
+![3 (2)](https://github.com/user-attachments/assets/5ae39950-85d7-4e5e-bed6-0e6786b9fc62)
 
-### ✔ Metodología
-Análisis realizado mediante `Heap Dump` en tiempo de ejecución, usando agrupación por clase.
+**📌 Observaciones Principales**  
+- Numerosos frames janky que afectan la fluidez (menos de 60 fps).  
+- El hilo `glide-source-th` consume más del 400% del tiempo de CPU, destacando la carga de procesamiento de imágenes con Glide.  
+- Métodos intensivos: `decodeBitmap`, `Bitmap.compress`, bloqueos por concurrencia (`lock contention`).
 
-![3](https://github.com/user-attachments/assets/c4097ed0-dab7-4fa6-86b4-1e0760aa5d8b)
-
-### 📌 Observaciones Principales
-
-| Clase               | Retained Size | Instancias |
-|---------------------|----------------|------------|
-| `EmojiCompat`       | 352,389 bytes  | 1          |
-| `MaterialButton`    | 12,493 bytes   | 66         |
-| `MaterialTextView`  | 11,193 bytes   | 64         |
-| `RecyclerView`      | 11,197 bytes   | 10         |
-| `LinearLayout`      | 9,639 bytes    | 96         |
-| `CardView`          | 9,505 bytes    | 9          |
-
-- `EmojiCompat` ocupa una cantidad significativa de memoria retenida, aunque solo tiene una instancia.
-- Varias vistas (`MaterialButton`, `TextView`, `RecyclerView`, `LinearLayout`) tienen un peso considerable.
-
-### ✅ Recomendaciones
-
-- Evaluar si `EmojiCompat` es necesario. Considerar desactivarlo si no se utiliza.
-- Reducir el uso de layouts anidados: optar por `ConstraintLayout`.
-- Utilizar `ViewStub` o `include` para mejorar eficiencia.
-- Optimizar adaptadores y vistas reciclables como `RecyclerView`.
+**✅ Recomendaciones**  
+- Optimizar cargas de imágenes con Glide, usar caché, `thumbnail()`, y reducir resoluciones innecesarias.  
+- Evitar compresión o decodificación repetida de imágenes.
 
 ---
 
-## 4. 📌 Conclusiones Generales
+## 4. ⚙️ Análisis de Trazado de Sistema y Eventos VSync  
+**✔ Metodología**  
+Se habilitó la guía VSync para visualizar la sincronización del renderizado entre hilos.
+![1 (2)](https://github.com/user-attachments/assets/fe378241-d5b6-4f62-b773-2d6eb722939f)
 
-| Aspecto Analizado     | Resultado / Estado                     | Recomendaciones                          |
-|------------------------|----------------------------------------|-------------------------------------------|
-| **Hilo Principal (UI)** | Saturado con tareas repetitivas        | Mover lógica pesada a hilos secundarios   |
-| **CPU**                | Consumo elevado en `dispatchMessage()` | Revisar callbacks registrados             |
-| **Memoria Nativa**     | Carga alta en RenderThread y Skia      | Optimizar renderizado gráfico             |
-| **Heap Dump**          | Uso ineficiente de vistas y componentes| Minimizar layouts anidados y vistas innecesarias |
+**📌 Observaciones Principales**  
+- Fragmentación del trabajo entre `RenderThread` y el hilo principal `example.vinilos`.  
+- Interrupciones y bloqueos detectados que causan jank en renderizado.  
+
+**✅ Recomendaciones**  
+- Descargar trabajo pesado del hilo principal a otros hilos o coroutines.  
+- Priorizar operaciones críticas para la fluidez de UI.
+
+---
+
+## 5. 🧩 Análisis Final de Métodos Críticos  
+**✔ Metodología**  
+Revisión de métodos con mayor consumo de CPU y análisis de bloqueos en hilos.
+![6](https://github.com/user-attachments/assets/23b601d9-f505-4c6d-bb8f-4f29c87178ec)
+![7](https://github.com/user-attachments/assets/431591bd-e88c-4403-bde9-c766f6b84a79)
+
+**📌 Observaciones Principales**  
+- Métodos Glide dominan el consumo CPU (`load/engine/decodeBitmap`).  
+- Repetidos bloqueos por acceso concurrente (`lock contention`).  
+- Actividad del recolector de basura (GC) visible, con funciones como `Marking thread roots`.
+
+**✅ Recomendaciones**  
+- Reducir concurrencia en acceso a recursos compartidos.  
+- Evaluar optimización o reemplazo de carga de imágenes.  
+- Optimizar gestión de memoria para reducir presión de GC.
 
 ---
 
-## 🛠 Herramientas y Buenas Prácticas Recomendadas
+## 📌 Conclusiones Generales  
 
-- `StrictMode`: para detectar operaciones de I/O en el hilo principal.
-- `Memory Profiler`: para seguimiento en tiempo real del uso de memoria.
-- `Systrace` / `Perfetto`: para visualizar cuellos de botella en ejecución.
-- `LeakCanary`: para detección automática de fugas de memoria.
+| Aspecto Analizado               | Resultado / Estado                          | Recomendaciones                             |
+|--------------------------------|--------------------------------------------|---------------------------------------------|
+| Uso de CPU y Hilos             | Uso CPU aceptable, pero 42 hilos activos   | Limitar creación de hilos y externalizar carga |
+| Cuellos de Botella CPU         | Métodos UI y polling consumen tiempo significativo | Optimizar eventos UI y callbacks           |
+| Carga de Imágenes (Glide)      | Cuello de botella fuerte en procesamiento de imágenes | Optimizar Glide, cachés, y resoluciones     |
+| Renderizado y VSync            | Fragmentación y jank visibles               | Descargar lógica pesada fuera del hilo UI   |
+| Gestión de Memoria y Bloqueos  | Bloqueos concurrentes y actividad GC alta  | Reducir bloqueos, mejorar gestión memoria   |
 
 ---
+
+## 🛠 Herramientas y Buenas Prácticas Recomendadas  
+
+- **StrictMode:** para detectar operaciones bloqueantes en UI thread.  
+- **Memory Profiler:** para monitoreo en tiempo real de uso de memoria.  
+- **Systrace / Perfetto:** para análisis detallado de sincronización y rendimiento.  
+- **LeakCanary:** para detección de fugas de memoria.  
+- **Uso de coroutines:** para optimización de hilos y tareas asíncronas.
+
+---
+
+¿Quieres que prepare este reporte también en PDF o en un documento Word/Google Docs para que puedas compartirlo o editarlo fácilmente?
