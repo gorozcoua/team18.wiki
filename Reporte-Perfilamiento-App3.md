@@ -109,6 +109,3 @@ Revisión de métodos con mayor consumo de CPU y análisis de bloqueos en hilos.
 - **LeakCanary:** para detección de fugas de memoria.  
 - **Uso de coroutines:** para optimización de hilos y tareas asíncronas.
 
----
-
-¿Quieres que prepare este reporte también en PDF o en un documento Word/Google Docs para que puedas compartirlo o editarlo fácilmente?
