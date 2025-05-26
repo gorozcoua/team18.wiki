@@ -191,7 +191,3 @@ Para mejorar la accesibilidad general de la aplicación "Vinilos" de forma soste
 3.  **Integración en el Flujo de Trabajo**:
     * Incorporar revisiones de accesibilidad como parte del proceso de desarrollo y pruebas para nuevas funcionalidades y actualizaciones.
     * Documentar las decisiones de diseño y desarrollo relacionadas con la accesibilidad.
-4.  **Monitoreo Continuo**:
-    * Establecer un plan para el monitoreo periódico de la accesibilidad de la aplicación, especialmente después de actualizaciones mayores o cambios en la interfaz de usuario.
-5.  **Feedback de Usuarios**:
-    * Considerar habilitar un canal para que los usuarios puedan reportar problemas de accesibilidad que encuentren en la aplicación.
